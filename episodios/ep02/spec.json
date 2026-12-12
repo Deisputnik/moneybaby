@@ -1,0 +1,55 @@
+{
+  "id": "ep02",
+  "tipo": "cancion",
+  "titulo_corto": "Arriba y abajo, a cepillarse los dientes",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Sonríe, sonríe, que brillan, que brillan,",
+      "los dientes de Plum como luces de cristal.",
+      "Arriba, abajo, arriba, abajo,",
+      "cepilla despacito, no hace falta prisa."
+    ],
+    "estrofa1": [
+      "Los dientes de adelante, ¡un, dos, tres!",
+      "Las muelas de atrás, ¡cuatro, cinco, seis!"
+    ],
+    "estrofa2": [
+      "Dos minutos cantando y quedan brillantes,",
+      "enjuaga y escupe, ¡y a sonreír como antes!"
+    ],
+    "puente": [
+      "Pompi cepilla, Doti cepilla, Plum cepilla también,",
+      "¡y la espuma de menta baila de arriba a abajo!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Arriba y abajo, a cepillarse los dientes | Canciones Infantiles",
+    "descripcion": "¡Hora de cepillarse los dientes con Pompi, Plum y Doti! Una canción para cantar y aprender a cepillarse durante dos minutos.\n\nLETRA\n\nSonríe, sonríe, que brillan, que brillan,\nlos dientes de Plum como luces de cristal.\nArriba, abajo, arriba, abajo,\ncepilla despacito, no hace falta prisa.\n\nLos dientes de adelante, ¡un, dos, tres!\nLas muelas de atrás, ¡cuatro, cinco, seis!\n\nDos minutos cantando y quedan brillantes,\nenjuaga y escupe, ¡y a sonreír como antes!\n\nPompi cepilla, Doti cepilla, Plum cepilla también,\n¡y la espuma de menta baila de arriba a abajo!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "cepillarse los dientes",
+      "canción de los dientes",
+      "canciones para niños",
+      "rutinas infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}
