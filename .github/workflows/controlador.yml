@@ -35,6 +35,7 @@ jobs:
         run: |
           git config user.name "moneybaby-bot"
           git config user.email "moneybaby-bot@users.noreply.github.com"
+          mkdir -p episodios cola equipo
           git add -A episodios cola equipo
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Controlador: estado [skip ci]"
