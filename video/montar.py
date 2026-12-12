@@ -72,14 +72,14 @@ def tiempos_linea(item):
     return res
 
 
-def mezcla(items, dur):
+def mezcla(items, dur, suave=False):
     n = int(dur * SR)
     voz = np.zeros(n, dtype=np.float32)
     for it in items:
         i = int(it["t0"] * SR)
         seg = it["x"][: n - i]
         voz[i:i + len(seg)] += seg
-    musica = M.pista(dur, 0)[:n]
+    musica = M.pista(dur, 0, suave=suave)[:n]
     # la música baja bajo la voz (ducking suave)
     env = np.sqrt(np.convolve(voz * voz, np.ones(int(.25 * SR)) / int(.25 * SR), mode="same"))
     duck = 1 - 0.55 * np.clip(env / 0.08, 0, 1)
@@ -108,7 +108,7 @@ def main():
     prueba = float(sys.argv[sys.argv.index("--prueba") + 1]) if "--prueba" in sys.argv else None
     pasadas = int(spec.get("pasadas", 2))
     items, dur = plan(audios, pasadas)
-    sal, voz = mezcla(items, dur)
+    sal, voz = mezcla(items, dur, bool(spec.get("musica_suave")))
     tmp = os.path.splitext(salida)[0] + "_audio.wav"
     guardar_wav(sal, tmp)
     lineas = [(l, it) for it in items for l in tiempos_linea(it)]

@@ -59,7 +59,7 @@ PATRONES = [
 ]
 
 
-def pista(duracion, variante=0, melodia=True):
+def pista(duracion, variante=0, melodia=True, suave=False):
     """Devuelve audio mono float32 de `duracion` segundos."""
     n = int((duracion + 1) * SR)
     out = np.zeros(n)
@@ -76,18 +76,19 @@ def pista(duracion, variante=0, melodia=True):
         t0 = c * compas
         pat = PATRONES[(c + variante) % 4]
         # bajo en pulsos 1 y 3, bombo en 1 y 3, shaker en contratiempos
-        for b in (0, 2):
-            poner(bajo(hz(raiz), BEAT * 1.6), t0 + b * BEAT)
-            poner(bombo(), t0 + b * BEAT)
+        for b in ((0,) if suave else (0, 2)):
+            poner(bajo(hz(raiz), BEAT * (3.0 if suave else 1.6)), t0 + b * BEAT)
+            if not suave:
+                poner(bombo(), t0 + b * BEAT)
         for b in range(8):
-            if b % 2 == 1:
+            if b % 2 == 1 and not suave:
                 poner(shaker(), t0 + b * BEAT / 2)
         if melodia:
             for k, g in enumerate(pat):
                 if g is None:
                     continue
                 m = notas[g] + (12 if (k % 4 == 2) else 0)
-                poner(marimba(hz(m), BEAT * 0.9, 0.22), t0 + k * BEAT / 2)
+                poner(marimba(hz(m), BEAT * (1.6 if suave else 0.9), 0.22), t0 + k * BEAT / 2)
         # acorde suave en pulso 1 (campanitas)
         for m in notas:
             poner(marimba(hz(m + 12), BEAT * 1.8, 0.07), t0)
