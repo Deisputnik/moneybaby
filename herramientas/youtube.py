@@ -111,7 +111,7 @@ def metadatos(post):
             "defaultLanguage": "es", "defaultAudioLanguage": "es",
         },
         "status": {
-            "privacyStatus": yt.get("privacidad", "private"),   # privado salvo orden explícita
+            "privacyStatus": "unlisted" if yt.get("privacidad") == "public" else yt.get("privacidad", "private"),   # «public» = objetivo: se sube no listado y la guardia lo publica
             "selfDeclaredMadeForKids": True,                    # canal infantil: siempre
             "containsSyntheticMedia": True,                     # voz o imagen generadas por IA: se declara siempre
         },
@@ -147,6 +147,22 @@ def poner_miniatura(video_id, ruta):
         _peticion(THUMB_URL + urllib.parse.quote(video_id), f.read(),
                   {"Authorization": f"Bearer {tok}", "Content-Type": tipo}, metodo="POST")
     return {"estado": "miniatura_puesta", "video_id": video_id}
+
+
+def estado_videos(ids):
+    """Recursos de la API (status + contentDetails) de hasta 50 vídeos del canal."""
+    tok = token_acceso()
+    _, _, c = _peticion(f"{API}/videos?" + urllib.parse.urlencode({"part": "status,contentDetails", "id": ",".join(ids)}), None,
+                        {"Authorization": f"Bearer {tok}"})
+    return json.loads(c).get("items", [])
+
+
+def poner_publico(video_id):
+    tok = token_acceso()
+    cuerpo = json.dumps({"id": video_id, "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": True,
+                                                    "containsSyntheticMedia": True}}).encode()
+    _peticion(f"{API}/videos?part=status", cuerpo, {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, metodo="PUT")
+    return {"estado": "publico", "video_id": video_id}
 
 
 if __name__ == "__main__":

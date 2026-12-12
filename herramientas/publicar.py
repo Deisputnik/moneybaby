@@ -91,7 +91,8 @@ def procesar(raiz=RAIZ, ahora=None, maximo=MAX_POR_EJECUCION, seco=False, subir=
             _guardar(ruta, item)
             informe["errores"].append({"id": ident, "error": str(e)[:300]})
             continue
-        item["estado"] = "publicado"
+        item["estado"] = "subido_no_listado" if item["youtube"].get("privacidad") == "public" else "publicado"
+        item["objetivo"] = item["youtube"].get("privacidad", "private")
         item["resultado"] = resultado
         item["publicado_utc"] = ahora.strftime("%Y-%m-%dT%H:%M:%SZ")
         destino = os.path.join(raiz, "publicados", os.path.basename(ruta))

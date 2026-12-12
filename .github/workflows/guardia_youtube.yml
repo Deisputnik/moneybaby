@@ -1,0 +1,43 @@
+name: Guardia YouTube
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 */2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guardia
+  cancel-in-progress: false
+
+jobs:
+  guardia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Revisar y publicar lo limpio
+        run: python3 herramientas/guardia_youtube.py
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name "moneybaby-bot"
+          git config user.email "moneybaby-bot@users.noreply.github.com"
+          git add -A publicados equipo
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Guardia YouTube [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then git push -q origin HEAD:main && exit 0; else git rebase --abort || true; fi
+            sleep $((5 * i))
+          done
+          exit 1

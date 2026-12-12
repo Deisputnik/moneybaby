@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""CONTROLADOR de Moneybaby: determinista, sin modelo. Corre cada 30 min y tras cada paso del flujo.
+
+Deduce la fase de cada episodio a partir de HECHOS (archivos y assets de las releases), no de un marcador que pueda quedarse desfasado:
+  voz      faltan las voces en la release «voz»         → lanza voces.yml (si hay ELEVENLABS_API_KEY)
+  render   hay voces, no hay vídeo en la release «cola» → lanza render.yml
+  calidad  hay vídeo y no hay calidad.json              → lanza calidad.yml
+  cola     calidad ≥ 90 → escribe cola/<id>.json (programado a ≥ 4 h del anterior) y lanza publicar.yml cuando toca
+  publicado / parado
+Cada episodio es independiente: un episodio parado NUNCA frena a los demás. Si una fase se relanza 3 veces sin avanzar, el episodio pasa a «parado»
+con el motivo en equipo/atascos.md (sin avisos al dueño). Salidas: equipo/control/ESTADO.md y equipo/atascos.md."""
+import glob
+import json
+import os
+import subprocess
+import sys
+
+import estado
+
+RAIZ = estado.RAIZ
+INTERVALO_H = 4          # horas entre subidas programadas (cuota: máx. ~6 al día)
+ESPERA_REINTENTO_MIN = 40
+MAX_LANZAMIENTOS = 3
+
+
+def gh(*args):
+    r = subprocess.run(["gh", *args], capture_output=True, text=True)
+    return r.returncode, r.stdout.strip(), r.stderr.strip()
+
+
+def assets(release):
+    rc, out, _ = gh("release", "view", release, "--json", "assets", "-q", ".assets[].name")
+    return set(out.split()) if rc == 0 else set()
+
+
+def lanzar(workflow, ident=None, extra=()):
+    args = ["workflow", "run", workflow]
+    if ident:
+        args += ["-f", f"id={ident}"]
+    for k, v in extra:
+        args += ["-f", f"{k}={v}"]
+    rc, _, err = gh(*args)
+    return rc == 0, err
+
+
+def fase_de(ident, spec, voz, cola):
+    if os.path.isfile(os.path.join(RAIZ, "publicados", f"{ident}.json")):
+        return "publicado"
+    if os.path.isfile(os.path.join(RAIZ, "cola", f"{ident}.json")):
+        return "cola"
+    cal = estado.leer(ident, "calidad.json")
+    if f"{ident}.mp4" in cola:
+        if not cal:
+            return "calidad"
+        return "cola_pendiente" if cal.get("ok") else "parado"
+    if all(f"{ident}-{p}.mp3" in voz for p in spec["partes"]):
+        return "render"
+    return "voz"
+
+
+def programar(ident, spec):
+    """Escribe cola/<id>.json con la hora de subida: ahora, o 4 h después de la última programada si aún no ha pasado."""
+    D = estado.datetime
+    hora = estado.ahora()
+    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")) + glob.glob(os.path.join(RAIZ, "publicados", "*.json")):
+        try:
+            d = D.datetime.fromisoformat(json.load(open(ruta, encoding="utf-8"))["programado_utc"].replace("Z", "+00:00"))
+            hora = max(hora, d + D.timedelta(hours=INTERVALO_H))
+        except Exception:  # noqa: BLE001
+            pass
+    item = {"id": ident, "video": f"{ident}.mp4", "programado_utc": estado.iso(hora), "youtube": spec["youtube"]}
+    with open(os.path.join(RAIZ, "cola", f"{ident}.json"), "w", encoding="utf-8") as f:
+        json.dump(item, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return item
+
+
+def anotar_atasco(ident, fase, motivo):
+    ruta = os.path.join(RAIZ, "equipo", "atascos.md")
+    linea = f"- {estado.iso()} · {ident} · {fase}: {motivo}\n"
+    previo = open(ruta, encoding="utf-8").read() if os.path.isfile(ruta) else "# Atascos de Moneybaby (los gestiona el Controlador solo)\n\n"
+    if f"{ident} · {fase}: {motivo}" not in previo:
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(previo + linea)
+
+
+def main():
+    os.makedirs(os.path.join(RAIZ, "cola"), exist_ok=True)
+    os.makedirs(os.path.join(RAIZ, "equipo", "control"), exist_ok=True)
+    hay_eleven = os.environ.get("HAY_ELEVEN", "") == "true"
+    voz, cola = assets("voz"), assets("cola")
+    filas = []
+    for ident in estado.episodios():
+        spec = estado.leer(ident, "spec.json")
+        est = estado.leer(ident) or {"fase": "", "intentos": {}}
+        fase = fase_de(ident, spec, voz, cola)
+        if fase != est.get("fase"):
+            est = {"fase": fase, "desde": estado.iso(), "intentos": {}, "nota": ""}
+        nota = est.get("nota", "")
+        n = est["intentos"].get(fase, 0)
+        reciente = est.get("lanzado") and (estado.ahora() - estado.datetime.datetime.fromisoformat(est["lanzado"].replace("Z", "+00:00"))).total_seconds() < ESPERA_REINTENTO_MIN * 60
+        if fase == "cola_pendiente":
+            programar(ident, spec)
+            fase = est["fase"] = "cola"
+            nota = "calidad ≥ 90: programado en cola/"
+        elif fase == "parado":
+            fallos = "; ".join(estado.leer(ident, "calidad.json").get("fallos", []))
+            nota = f"calidad < 90: {fallos}"
+            anotar_atasco(ident, "calidad", fallos)
+        elif fase in ("voz", "render", "calidad") and not reciente:
+            flujo = {"voz": "voces.yml", "render": "render.yml", "calidad": "calidad.yml"}[fase]
+            if fase == "voz" and not hay_eleven:
+                nota = "esperando la voz (sin ELEVENLABS_API_KEY: se genera en sesión con el conector)"
+            elif n >= MAX_LANZAMIENTOS:
+                nota = f"parado: {fase} relanzado {n} veces sin avanzar"
+                anotar_atasco(ident, fase, nota)
+                fase = est["fase"] = "parado"
+            else:
+                ok, err = lanzar(flujo, ident)
+                est["intentos"][fase] = n + 1
+                est["lanzado"] = estado.iso()
+                nota = f"lanzado {flujo} (intento {n + 1})" if ok else f"no se pudo lanzar {flujo}: {err[:120]}"
+                if not ok:
+                    anotar_atasco(ident, fase, nota)
+        est["nota"] = nota
+        estado.escribir(ident, est)
+        filas.append((ident, spec.get("tipo", ""), fase, nota))
+    # publicar lo que ya toca (en vez de esperar al reloj de publicar.yml)
+    ahora = estado.ahora()
+    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")):
+        try:
+            t = json.load(open(ruta, encoding="utf-8"))
+            if estado.datetime.datetime.fromisoformat(t["programado_utc"].replace("Z", "+00:00")) <= ahora and t.get("estado", "pendiente") == "pendiente":
+                lanzar("publicar.yml", extra=[("seco", "false")])
+                break
+        except Exception:  # noqa: BLE001
+            pass
+    semaforo = "🔴" if any(f[2] == "parado" for f in filas) else ("🟡" if any(f[2] in ("voz", "render", "calidad") for f in filas) else "🟢")
+    md = [f"# Estado de Moneybaby {semaforo}", f"Actualizado {estado.iso()}", "", "| Episodio | Tipo | Fase | Nota |", "|---|---|---|---|"]
+    md += [f"| {a} | {b} | {c} | {d} |" for a, b, c, d in filas]
+    with open(os.path.join(RAIZ, "equipo", "control", "ESTADO.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(md) + "\n")
+    print("\n".join(md))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

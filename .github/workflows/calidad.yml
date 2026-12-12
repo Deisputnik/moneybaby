@@ -1,0 +1,46 @@
+name: Calidad
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Episodio (p. ej. ep02)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calidad
+  cancel-in-progress: false
+
+jobs:
+  calidad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Descargar el vídeo
+        run: |
+          mkdir -p render
+          gh release download cola --pattern "${{ inputs.id }}.mp4" --dir render
+      - name: Medir
+        run: python3 herramientas/calidad.py "${{ inputs.id }}" "render/${{ inputs.id }}.mp4" || true
+      - name: Guardar resultado
+        run: |
+          git config user.name "moneybaby-bot"
+          git config user.email "moneybaby-bot@users.noreply.github.com"
+          git add -A episodios
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Calidad ${{ inputs.id }} [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then git push -q origin HEAD:main && exit 0; else git rebase --abort || true; fi
+            sleep $((5 * i))
+          done
+          exit 1

@@ -1,0 +1,47 @@
+name: Controlador
+
+# Determinista, sin modelo. Cada 30 min y cada vez que termina un paso del flujo. Detalles en herramientas/controlador.py.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_run:
+    workflows: ["Voces", "Render", "Calidad", "Publicar cola", "Guardia YouTube"]
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: controlador
+  cancel-in-progress: false
+
+jobs:
+  controlador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HAY_ELEVEN: ${{ secrets.ELEVENLABS_API_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Controlador
+        run: python3 herramientas/controlador.py
+      - name: Guardar estado
+        run: |
+          git config user.name "moneybaby-bot"
+          git config user.email "moneybaby-bot@users.noreply.github.com"
+          git add -A episodios cola equipo
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Controlador: estado [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then git push -q origin HEAD:main && exit 0; else git rebase --abort || true; fi
+            sleep $((5 * i))
+          done
+          git push -q origin "HEAD:rescate/controlador-${GITHUB_RUN_ID}" && echo "::error::estado a salvo en rama de rescate"
+          exit 1

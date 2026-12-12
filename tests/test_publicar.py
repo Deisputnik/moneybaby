@@ -28,10 +28,11 @@ class TestMetadatos(unittest.TestCase):
         self.assertEqual(m["status"]["privacyStatus"], "private")
         self.assertEqual(m["snippet"]["categoryId"], "10")
 
-    def test_publico_solo_si_se_pide(self):
+    def test_publico_solo_si_se_pide_y_pasa_por_la_guardia(self):
+        """«public» es el objetivo: se sube NO LISTADO y la guardia lo publica tras la revisión."""
         ep = episodio()
         ep["youtube"]["privacidad"] = "public"
-        self.assertEqual(youtube.metadatos(ep)["status"]["privacyStatus"], "public")
+        self.assertEqual(youtube.metadatos(ep)["status"]["privacyStatus"], "unlisted")
 
     def test_rechaza_otras_marcas_y_enlaces(self):
         ep = episodio()

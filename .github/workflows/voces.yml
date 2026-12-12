@@ -1,0 +1,37 @@
+name: Voces
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Episodio (p. ej. ep02)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voces
+  cancel-in-progress: false
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generar voces
+        run: python3 herramientas/voces.py "${{ inputs.id }}" voz_out
+      - name: Subir a la release voz
+        run: |
+          gh release view voz >/dev/null 2>&1 || gh release create voz --prerelease --title "voz" --notes "Voces de los episodios (no van en git)."
+          for f in voz_out/*.mp3; do
+            cp "$f" "voz_out/${{ inputs.id }}-$(basename "$f")"
+            gh release upload voz "voz_out/${{ inputs.id }}-$(basename "$f")" --clobber
+          done

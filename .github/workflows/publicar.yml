@@ -2,7 +2,7 @@ name: Publicar cola
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       seco:
@@ -66,7 +66,7 @@ jobs:
           git config user.email "moneybaby-bot@users.noreply.github.com"
           git add -A cola publicados
           if ! git diff --cached --quiet; then
-            git commit -m "Publicador: estado de la cola"
+            git commit -m "Publicador: estado de la cola [skip ci]"
             git pull --rebase origin main
             git push origin HEAD:main
           fi

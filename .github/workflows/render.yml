@@ -1,0 +1,46 @@
+name: Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Episodio (p. ej. ep02)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libcairo2 ffmpeg >/dev/null
+          pip install -q numpy cairocffi
+          mkdir -p ~/.fonts && cp video/fuentes/*.ttf ~/.fonts/ && fc-cache -f
+      - name: Voces
+        run: |
+          mkdir -p voz_in
+          gh release download voz --pattern "${{ inputs.id }}-*.mp3" --dir voz_in
+          for f in voz_in/${{ inputs.id }}-*.mp3; do
+            n=$(basename "$f" .mp3); n=${n#${{ inputs.id }}-}
+            ffmpeg -y -loglevel error -i "$f" -ar 44100 -ac 1 "voz_in/$n.wav"
+          done
+      - name: Render
+        run: python3 -I video/montar.py episodios/${{ inputs.id }}/spec.json voz_in "${{ inputs.id }}.mp4"
+      - name: Subir a la release cola
+        run: |
+          gh release view cola >/dev/null 2>&1 || gh release create cola --prerelease --title "cola" --notes "Vídeos pendientes de subir. Los borra el publicador."
+          gh release upload cola "${{ inputs.id }}.mp4" --clobber
