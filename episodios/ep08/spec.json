@@ -1,0 +1,55 @@
+{
+  "id": "ep08",
+  "tipo": "cancion",
+  "titulo_corto": "Buenos días, burbujas",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Buenos días, buenos días, ya sale el sol,",
+      "estiro los brazos y digo: ¡hola!",
+      "Bostezo un poquito, me froto los ojos,",
+      "hoy va a ser un día lleno de gozo."
+    ],
+    "estrofa1": [
+      "Me lavo la cara, me peino el pelito,",
+      "me visto despacio y desayuno un poquito."
+    ],
+    "estrofa2": [
+      "Plum se despierta, Doti da un salto,",
+      "Pompi se ríe y lo celebra a lo alto."
+    ],
+    "puente": [
+      "Un día nuevo para jugar,",
+      "¡buenos días, amigos, vamos a empezar!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Buenos días, burbujas | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti despiertan con un nuevo día! Una canción para empezar la mañana con alegría.\n\nLETRA\n\nBuenos días, buenos días, ya sale el sol,\nestiro los brazos y digo: ¡hola!\nBostezo un poquito, me froto los ojos,\nhoy va a ser un día lleno de gozo.\n\nMe lavo la cara, me peino el pelito,\nme visto despacio y desayuno un poquito.\n\nPlum se despierta, Doti da un salto,\nPompi se ríe y lo celebra a lo alto.\n\nUn día nuevo para jugar,\n¡buenos días, amigos, vamos a empezar!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "buenos días",
+      "rutina de la mañana",
+      "canciones para despertar",
+      "canciones para niños",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

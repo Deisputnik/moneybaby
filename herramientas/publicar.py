@@ -91,6 +91,12 @@ def procesar(raiz=RAIZ, ahora=None, maximo=MAX_POR_EJECUCION, seco=False, subir=
             _guardar(ruta, item)
             informe["errores"].append({"id": ident, "error": str(e)[:300]})
             continue
+        mini = os.path.join(raiz, "episodios", ident, "miniatura.png")
+        if resultado.get("video_id") and os.path.isfile(mini):
+            try:
+                youtube.poner_miniatura(resultado["video_id"], mini)
+            except Exception as e:  # noqa: BLE001 - la miniatura no debe tumbar la publicación
+                item["aviso_miniatura"] = str(e)[:200]
         item["estado"] = "subido_no_listado" if item["youtube"].get("privacidad") == "public" else "publicado"
         item["objetivo"] = item["youtube"].get("privacidad", "private")
         item["resultado"] = resultado

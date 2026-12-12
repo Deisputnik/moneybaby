@@ -1,0 +1,55 @@
+{
+  "id": "ep09",
+  "tipo": "cancion",
+  "titulo_corto": "Contento, triste, enfadado: ¡todo pasa!",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "A veces estoy contento, a veces estoy triste,",
+      "a veces me enfado y luego se me quita.",
+      "Respiro hondo, cuento hasta tres,",
+      "y vuelvo a sonreír otra vez."
+    ],
+    "estrofa1": [
+      "Cuando estoy contento, salto y bailo,",
+      "cuando estoy triste, pido un abrazo."
+    ],
+    "estrofa2": [
+      "Cuando me enfado, respiro despacio,",
+      "y el enfado se va, poquito a poquito."
+    ],
+    "puente": [
+      "Todas las emociones son parte de mí,",
+      "¡y con mis amigos me siento feliz!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Contento, triste, enfadado: ¡todo pasa! | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti cantan sobre lo que sentimos! Una canción para reconocer las emociones con calma.\n\nLETRA\n\nA veces estoy contento, a veces estoy triste,\na veces me enfado y luego se me quita.\nRespiro hondo, cuento hasta tres,\ny vuelvo a sonreír otra vez.\n\nCuando estoy contento, salto y bailo,\ncuando estoy triste, pido un abrazo.\n\nCuando me enfado, respiro despacio,\ny el enfado se va, poquito a poquito.\n\nTodas las emociones son parte de mí,\n¡y con mis amigos me siento feliz!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "emociones",
+      "las emociones para niños",
+      "canción de las emociones",
+      "canciones para niños",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}
