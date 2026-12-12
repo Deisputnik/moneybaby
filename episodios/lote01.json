@@ -1,0 +1,16 @@
+{
+  "lote": "01",
+  "regla": "Se abre el canal al publicar cuando haya 8 episodios aprobados por calidad (docs/calidad.md).",
+  "episodios": [
+    {"id": "ep01", "tema": "Baño", "titulo": "¡Pompi no quiere bañarse! | Burbuja, burbuja, a la bañera | Canciones Infantiles", "leccion": "El baño puede ser divertido: manos, pies y cabeza", "letra": "letras/ep01.md", "estado": "letra_lista"},
+    {"id": "ep02", "tema": "Dientes", "titulo": "¡Los dientes de Plum brillan! | Arriba y abajo | Canciones Infantiles", "leccion": "Cepillarse dos minutos, delante y detrás", "letra": "letras/ep02.md", "estado": "letra_lista"},
+    {"id": "ep03", "tema": "Compartir", "titulo": "¡Una burbuja grande para todos! | Compartir es jugar | Canciones Infantiles", "leccion": "Compartir juguetes y esperar el turno", "estado": "letra_pendiente"},
+    {"id": "ep04", "tema": "Números 1 a 10", "titulo": "¡Doti cuenta diez burbujas! | Diez burbujas | Canciones Infantiles", "leccion": "Contar hasta 10", "estado": "letra_pendiente"},
+    {"id": "ep05", "tema": "Colores", "titulo": "¡Doti pinta el aire! | Los colores de las burbujas | Canciones Infantiles", "leccion": "Colores primarios y mezclas sencillas", "estado": "letra_pendiente"},
+    {"id": "ep06", "tema": "Oscuridad", "titulo": "¡Pompi tiene miedo a la oscuridad! | Luz de burbuja | Canciones Infantiles", "leccion": "La oscuridad es segura y se puede pedir ayuda", "estado": "letra_pendiente"},
+    {"id": "ep07", "tema": "Pañal y orinal", "titulo": "¡Adiós, pañal! | Mi orinal | Canciones Infantiles", "leccion": "Avisar y sentarse sin prisa, sin presión", "estado": "letra_pendiente"},
+    {"id": "ep08", "tema": "Mañana", "titulo": "¡Buenos días, burbujas! | Mi mañana | Canciones Infantiles", "leccion": "Rutina: lavarse, vestirse, desayunar", "estado": "letra_pendiente"},
+    {"id": "ep09", "tema": "Nana", "titulo": "¡A dormir, Pompi! | Burbujas para soñar | Canciones Infantiles", "leccion": "Rutina de sueño; versión larga y lenta (10 min)", "estado": "letra_pendiente"},
+    {"id": "ep10", "tema": "Emociones", "titulo": "¡Hoy me siento…! | Alegre, triste, enfadado | Canciones Infantiles", "leccion": "Nombrar las emociones y calmarse", "estado": "letra_pendiente"}
+  ]
+}

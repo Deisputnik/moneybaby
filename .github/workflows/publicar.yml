@@ -1,0 +1,72 @@
+name: Publicar cola
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Simular sin subir nada"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Hay algo en la cola
+        id: hay
+        run: |
+          if ls cola/*.json >/dev/null 2>&1; then echo "hay=true" >> "$GITHUB_OUTPUT"; else echo "hay=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Asegurar la release cola
+        if: steps.hay.outputs.hay == 'true'
+        run: |
+          gh release view cola >/dev/null 2>&1 || gh release create cola --prerelease --title "cola" --notes "Cola de vídeos pendientes de subir. Los borra el publicador."
+
+      - name: Descargar vídeos de la release cola
+        if: steps.hay.outputs.hay == 'true'
+        run: |
+          mkdir -p render
+          gh release download cola --pattern "*.mp4" --dir render || echo "Sin vídeos en la release cola"
+
+      - name: Publicar
+        if: steps.hay.outputs.hay == 'true'
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SECO: ${{ github.event_name == 'workflow_dispatch' && inputs.seco }}
+        run: |
+          if [ "$SECO" = "true" ]; then python3 herramientas/publicar.py --seco; else python3 herramientas/publicar.py; fi
+
+      - name: Borrar de la release los vídeos ya subidos
+        if: always() && steps.hay.outputs.hay == 'true'
+        run: |
+          if [ -f render/publicados.txt ]; then
+            while read -r f; do gh release delete-asset cola "$f" -y || true; done < render/publicados.txt
+          fi
+
+      - name: Guardar el estado de la cola
+        if: always() && steps.hay.outputs.hay == 'true'
+        run: |
+          git config user.name "moneybaby-bot"
+          git config user.email "moneybaby-bot@users.noreply.github.com"
+          git add -A cola publicados
+          if ! git diff --cached --quiet; then
+            git commit -m "Publicador: estado de la cola"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

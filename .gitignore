@@ -1,0 +1,13 @@
+# Vídeo, audio e imágenes pesadas: nunca en git (van a la release «cola»)
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+render/
+tmp/
+__pycache__/
+*.pyc
+.env
+*.token
