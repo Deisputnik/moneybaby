@@ -58,10 +58,10 @@ def banner(ruta):
     agua(c)
     c.restore()
     # personajes dentro de la zona segura (1546x423 centrada)
-    for nombre, x, y, r, f in [("pompi", 650, 770, 150, 0.0), ("doti", 1770, 780, 120, 2.2), ("plum", 1985, 810, 92, 1.1)]:
+    for nombre, x, y, r, f in [("pompi", 640, 770, 150, 0.0), ("doti", 1690, 780, 115, 2.2), ("plum", 1880, 810, 85, 1.1)]:
         E.personaje(c, nombre, x, y, r, 0.45, 0.7, f, False)
-    E.texto_contorno(c, "Moneybaby", 1250, 760, 138, (1, .93, .3), (.05, .35, .65), 24)
-    E.texto_contorno(c, "Canciones para cantar y bailar", 1250, 850, 50, (1, 1, 1), (.4, .25, .8), 14)
+    E.texto_contorno(c, "Moneybaby", 1180, 760, 130, (1, .93, .3), (.05, .35, .65), 24)
+    E.texto_contorno(c, "Canciones para cantar y bailar", 1180, 850, 46, (1, 1, 1), (.4, .25, .8), 14)
     s.write_to_png(ruta)
 
 
