@@ -12,7 +12,7 @@ import sys
 import estado
 import youtube
 
-ESPERA_H = 3
+ESPERA_H = 1
 
 
 def motivo(v):
