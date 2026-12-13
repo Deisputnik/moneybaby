@@ -77,6 +77,17 @@
    "modelo": "music_v1",
    "song_id": "oGoHBRqPKU0tfADkdqww",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep17",
+   "titulo": "Mueve, mueve el cuerpo",
+   "tipo": "cancion",
+   "archivo": "ep17-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "WI0ROVO7QsLrbzJS0eQG",
+   "fecha": "2026-12-13"
   }
  ]
 }
