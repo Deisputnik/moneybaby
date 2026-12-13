@@ -1,0 +1,54 @@
+{
+  "id": "ep18",
+  "tipo": "cancion",
+  "titulo_corto": "Un amigo nuevo en la bañera",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Un amigo nuevo ha llegado hoy,",
+      "con él somos uno más en la bañera.",
+      "Le damos la mano, le damos un lugar,",
+      "¡con amigos nuevos se juega mucho más!"
+    ],
+    "estrofa1": [
+      "Pompi le enseña el mar de jabón,",
+      "y Plum le presta su patito de goma."
+    ],
+    "estrofa2": [
+      "Doti le pinta una estrella en la mejilla,",
+      "y el nuevo amigo sonríe feliz."
+    ],
+    "puente": [
+      "Ser amable es fácil y trae alegría,",
+      "¡un amigo más es un día mejor!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Un amigo nuevo en la bañera | Canciones Infantiles",
+    "descripcion": "Llega un amigo nuevo a la bañera y la pandilla le da la bienvenida. Una canción sobre la amistad.\n\nLETRA\n\nUn amigo nuevo ha llegado hoy,\ncon él somos uno más en la bañera.\nLe damos la mano, le damos un lugar,\n¡con amigos nuevos se juega mucho más!\n\nPompi le enseña el mar de jabón,\ny Plum le presta su patito de goma.\n\nDoti le pinta una estrella en la mejilla,\ny el nuevo amigo sonríe feliz.\n\nSer amable es fácil y trae alegría,\n¡un amigo más es un día mejor!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "amistad para niños",
+      "hacer amigos",
+      "canción de la amistad",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

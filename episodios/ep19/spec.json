@@ -1,0 +1,54 @@
+{
+  "id": "ep19",
+  "tipo": "cancion",
+  "titulo_corto": "Vamos de paseo en la barca",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Remo, remo, remo, vamos de paseo,",
+      "la barca de patito flota sobre el mar.",
+      "Un poquito aquí, un poquito allá,",
+      "¡qué bonito es navegar, navegar, navegar!"
+    ],
+    "estrofa1": [
+      "Pompi mira lejos con su catalejo",
+      "y ve una isla hecha de jabón."
+    ],
+    "estrofa2": [
+      "Plum lleva el timón con mucho cuidado,",
+      "y Doti saluda a un pez de cristal."
+    ],
+    "puente": [
+      "Volvemos despacio, ya es hora de cenar,",
+      "¡qué día tan lindo, mañana, más!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Vamos de paseo en la barca | Canciones Infantiles",
+    "descripcion": "La pandilla sale de paseo en una barca de patito por la gran bañera. ¡Una aventura tranquila y divertida!\n\nLETRA\n\nRemo, remo, remo, vamos de paseo,\nla barca de patito flota sobre el mar.\nUn poquito aquí, un poquito allá,\n¡qué bonito es navegar, navegar, navegar!\n\nPompi mira lejos con su catalejo\ny ve una isla hecha de jabón.\n\nPlum lleva el timón con mucho cuidado,\ny Doti saluda a un pez de cristal.\n\nVolvemos despacio, ya es hora de cenar,\n¡qué día tan lindo, mañana, más!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "paseo en barca",
+      "canción de aventuras",
+      "canciones para niños",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ep14",
+  "tipo": "cancion",
+  "titulo_corto": "Círculo, cuadrado, triángulo",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Círculo, círculo, redondo como el sol,",
+      "cuadrado, cuadrado, con cuatro lados, ¡mira!",
+      "Triángulo, triángulo, tres puntitas son,",
+      "¡las formas nos rodean, qué bonita canción!"
+    ],
+    "estrofa1": [
+      "Pompi es un círculo, redondo y brillante,",
+      "rueda por la bañera sin parar un instante."
+    ],
+    "estrofa2": [
+      "Plum encuentra un cuadrado, la esponja de baño,",
+      "y Doti dibuja un triángulo en el vaho."
+    ],
+    "puente": [
+      "Redondo, cuadrado, triángulo y más,",
+      "¡buscamos las formas por todos lados!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Círculo, cuadrado, triángulo | Canciones Infantiles",
+    "descripcion": "Una canción para aprender las formas con la pandilla: círculo, cuadrado y triángulo.\n\nLETRA\n\nCírculo, círculo, redondo como el sol,\ncuadrado, cuadrado, con cuatro lados, ¡mira!\nTriángulo, triángulo, tres puntitas son,\n¡las formas nos rodean, qué bonita canción!\n\nPompi es un círculo, redondo y brillante,\nrueda por la bañera sin parar un instante.\n\nPlum encuentra un cuadrado, la esponja de baño,\ny Doti dibuja un triángulo en el vaho.\n\nRedondo, cuadrado, triángulo y más,\n¡buscamos las formas por todos lados!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "las formas para niños",
+      "figuras geométricas",
+      "aprender formas",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

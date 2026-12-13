@@ -1,0 +1,54 @@
+{
+  "id": "ep15",
+  "tipo": "cancion",
+  "titulo_corto": "Hoy llueve, hoy hace sol",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Hoy llueve, ¡plin, plin, plin!, gotitas en la ventana,",
+      "hoy hace sol, ¡qué calor!, y brilla la mañana.",
+      "Si hay viento, ¡fiu, fiu, fiu!, volamos como plumas,",
+      "con lluvia o con sol, ¡cantamos todos juntos!"
+    ],
+    "estrofa1": [
+      "Cuando llueve, Pompi salta en los charcos,",
+      "y chapotea contento con sus botitas nuevas."
+    ],
+    "estrofa2": [
+      "Cuando brilla el sol, Doti pinta un arcoíris,",
+      "y Plum se pone el gorro para no quemarse."
+    ],
+    "puente": [
+      "Llueva o haga sol, siempre hay un juego,",
+      "¡las nubes y el viento son nuestros amigos!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Hoy llueve, hoy hace sol | Canciones Infantiles",
+    "descripcion": "Pompi, Plum y Doti cantan al tiempo: cuando llueve, cuando hace sol y cuando sopla el viento.\n\nLETRA\n\nHoy llueve, ¡plin, plin, plin!, gotitas en la ventana,\nhoy hace sol, ¡qué calor!, y brilla la mañana.\nSi hay viento, ¡fiu, fiu, fiu!, volamos como plumas,\ncon lluvia o con sol, ¡cantamos todos juntos!\n\nCuando llueve, Pompi salta en los charcos,\ny chapotea contento con sus botitas nuevas.\n\nCuando brilla el sol, Doti pinta un arcoíris,\ny Plum se pone el gorro para no quemarse.\n\nLlueva o haga sol, siempre hay un juego,\n¡las nubes y el viento son nuestros amigos!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "el tiempo para niños",
+      "la lluvia y el sol",
+      "canción del tiempo",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

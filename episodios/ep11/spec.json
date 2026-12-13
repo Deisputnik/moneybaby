@@ -1,0 +1,54 @@
+{
+  "id": "ep11",
+  "tipo": "cancion",
+  "titulo_corto": "Patitos de goma, ¡cuac, cuac, cuac!",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Patitos de goma, ¡cuac, cuac, cuac!,",
+      "navegan en fila por el mar de jabón.",
+      "Uno va delante, otro va detrás,",
+      "¡y todos cantando una linda canción!"
+    ],
+    "estrofa1": [
+      "Pompi se sube al patito amarillo",
+      "y rema contento con su cucharón."
+    ],
+    "estrofa2": [
+      "Plum cuenta uno, dos, tres patitos,",
+      "y Doti les pone un lazo de color."
+    ],
+    "puente": [
+      "Cuac, cuac, cuac, qué bien se pasa,",
+      "¡navegando juntos hacia el sol!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Patitos de goma, ¡cuac, cuac, cuac! | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti pasean con los patitos de goma por el mar de jabón! Una canción para contar y reír.\n\nLETRA\n\nPatitos de goma, ¡cuac, cuac, cuac!,\nnavegan en fila por el mar de jabón.\nUno va delante, otro va detrás,\n¡y todos cantando una linda canción!\n\nPompi se sube al patito amarillo\ny rema contento con su cucharón.\n\nPlum cuenta uno, dos, tres patitos,\ny Doti les pone un lazo de color.\n\nCuac, cuac, cuac, qué bien se pasa,\n¡navegando juntos hacia el sol!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "patitos de goma",
+      "canción de los patitos",
+      "contar para niños",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ep17",
+  "tipo": "cancion",
+  "titulo_corto": "Mueve, mueve el cuerpo",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Mueve, mueve los brazos, arriba y abajo,",
+      "mueve, mueve las piernas, ¡qué bien que lo hago!",
+      "Palmas, palmas, palmas, y un salto al final,",
+      "¡bailamos y reímos, no hay quien nos pare ya!"
+    ],
+    "estrofa1": [
+      "Pompi mueve la cabeza a un lado y a otro,",
+      "y Doti da vueltas como un remolino."
+    ],
+    "estrofa2": [
+      "Plum mueve los dedos como las olitas,",
+      "y todos juntos hacen la ola grandota."
+    ],
+    "puente": [
+      "Un salto, una vuelta, un aplauso final,",
+      "¡a respirar hondo y a descansar!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Mueve, mueve el cuerpo | Canciones Infantiles",
+    "descripcion": "Pompi, Plum y Doti mueven el cuerpo al ritmo de la música: brazos, piernas, manos y pies.\n\nLETRA\n\nMueve, mueve los brazos, arriba y abajo,\nmueve, mueve las piernas, ¡qué bien que lo hago!\nPalmas, palmas, palmas, y un salto al final,\n¡bailamos y reímos, no hay quien nos pare ya!\n\nPompi mueve la cabeza a un lado y a otro,\ny Doti da vueltas como un remolino.\n\nPlum mueve los dedos como las olitas,\ny todos juntos hacen la ola grandota.\n\nUn salto, una vuelta, un aplauso final,\n¡a respirar hondo y a descansar!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "baile infantil",
+      "mueve el cuerpo",
+      "canciones para bailar",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}

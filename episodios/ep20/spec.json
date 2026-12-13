@@ -1,0 +1,56 @@
+{
+  "id": "ep20",
+  "tipo": "cancion",
+  "titulo_corto": "La siesta de Plum",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[softly, singing a gentle sweet lullaby]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Duerme, Plum, duerme, que el agua se mece,",
+      "las burbujas flotan y el día se aquieta.",
+      "Cierra los ojitos, respira despacito,",
+      "que un sueño de espuma te viene a abrazar."
+    ],
+    "estrofa1": [
+      "Pompi baja la voz y apaga el grifo,",
+      "y Doti se tumba en su cama de jabón."
+    ],
+    "estrofa2": [
+      "La luz es suave, el agua tibia,",
+      "y un patito de goma vigila el rincón."
+    ],
+    "puente": [
+      "Shhh, shhh, que Plum se duerme,",
+      "¡hasta luego, hasta luego, burbujitas del sol!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | La siesta de Plum | Nana y Canciones Infantiles",
+    "descripcion": "Una nana suave para la hora de la siesta con Plum, Pompi y Doti.\n\nLETRA\n\nDuerme, Plum, duerme, que el agua se mece,\nlas burbujas flotan y el día se aquieta.\nCierra los ojitos, respira despacito,\nque un sueño de espuma te viene a abrazar.\n\nPompi baja la voz y apaga el grifo,\ny Doti se tumba en su cama de jabón.\n\nLa luz es suave, el agua tibia,\ny un patito de goma vigila el rincón.\n\nShhh, shhh, que Plum se duerme,\n¡hasta luego, hasta luego, burbujitas del sol!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "nana",
+      "canción de cuna",
+      "música para dormir bebés",
+      "canciones para dormir",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "musica_suave": true
+}

@@ -18,7 +18,8 @@ import sys
 import estado
 
 RAIZ = estado.RAIZ
-INTERVALO_H = 4          # horas entre subidas programadas (cuota: máx. ~6 al día)
+INTERVALO_H = 6          # horas entre subidas programadas (≈4 al día; YouTube limita las subidas de un canal nuevo)
+MAX_EN_PRODUCCION = 3    # episodios a la vez entre voz y cola: no se gastan créditos de voz por delante de lo que se puede publicar
 ESPERA_REINTENTO_MIN = 40
 MAX_LANZAMIENTOS = 3
 
@@ -90,7 +91,11 @@ def main():
     hay_eleven = os.environ.get("HAY_ELEVEN", "") == "true"
     voz, cola = assets("voz"), assets("cola")
     filas = []
-    for ident in estado.episodios():
+    ids = estado.episodios()
+    fases = {i: fase_de(i, estado.leer(i, "spec.json"), voz, cola) for i in ids}
+    en_produccion = sum(1 for f in fases.values() if f in ("render", "calidad", "cola_pendiente", "cola"))
+    voz_en_curso = any(f == "voz" and (estado.leer(i) or {}).get("intentos", {}).get("voz", 0) > 0 for i, f in fases.items())
+    for ident in ids:
         spec = estado.leer(ident, "spec.json")
         est = estado.leer(ident) or {"fase": "", "intentos": {}}
         fase = fase_de(ident, spec, voz, cola)
@@ -111,6 +116,8 @@ def main():
             flujo = {"voz": "voces.yml", "render": "render.yml", "calidad": "calidad.yml"}[fase]
             if fase == "voz" and not hay_eleven:
                 nota = "esperando la voz (sin ELEVENLABS_API_KEY: se genera en sesión con el conector)"
+            elif fase == "voz" and n == 0 and (en_produccion >= MAX_EN_PRODUCCION or voz_en_curso):
+                nota = "en espera: ya hay episodios en producción (se empieza cuando salga alguno)"
             elif n >= MAX_LANZAMIENTOS:
                 nota = f"parado: {fase} relanzado {n} veces sin avanzar"
                 anotar_atasco(ident, fase, nota)
@@ -119,6 +126,8 @@ def main():
                 ok, err = lanzar(flujo, ident)
                 est["intentos"][fase] = n + 1
                 est["lanzado"] = estado.iso()
+                if fase == "voz":
+                    voz_en_curso = True
                 nota = f"lanzado {flujo} (intento {n + 1})" if ok else f"no se pudo lanzar {flujo}: {err[:120]}"
                 if not ok:
                     anotar_atasco(ident, fase, nota)

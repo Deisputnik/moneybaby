@@ -1,0 +1,54 @@
+{
+  "id": "ep16",
+  "tipo": "cancion",
+  "titulo_corto": "Cuidamos el agua",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Gota a gota, gota a gota, el agua hay que cuidar,",
+      "cierro el grifo mientras me froto, ¡qué fácil de hacer!",
+      "El agua es un tesoro, no la dejo correr,",
+      "¡gota a gota, gota a gota, la sé aprovechar!"
+    ],
+    "estrofa1": [
+      "Pompi se lava los dientes con calma",
+      "y cierra el grifo, ¡clic!, para no gastar."
+    ],
+    "estrofa2": [
+      "Plum recoge el agua de lluvia en un cubo,",
+      "y riega las flores, ¡qué bien que se ven!"
+    ],
+    "puente": [
+      "Si cuidamos el agua, cuidamos el mundo,",
+      "¡y todos los peces nadan contentos!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Cuidamos el agua | Canciones Infantiles",
+    "descripcion": "Una canción para aprender a cuidar el agua: cerrar el grifo y no malgastarla.\n\nLETRA\n\nGota a gota, gota a gota, el agua hay que cuidar,\ncierro el grifo mientras me froto, ¡qué fácil de hacer!\nEl agua es un tesoro, no la dejo correr,\n¡gota a gota, gota a gota, la sé aprovechar!\n\nPompi se lava los dientes con calma\ny cierra el grifo, ¡clic!, para no gastar.\n\nPlum recoge el agua de lluvia en un cubo,\ny riega las flores, ¡qué bien que se ven!\n\nSi cuidamos el agua, cuidamos el mundo,\n¡y todos los peces nadan contentos!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "etiquetas": [
+      "cuidar el agua",
+      "el medio ambiente para niños",
+      "canción del agua",
+      "canciones infantiles",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true
+}
