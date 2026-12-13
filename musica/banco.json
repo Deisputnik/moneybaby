@@ -121,6 +121,18 @@
    "modelo": "music_v1",
    "song_id": "1dFhhDsZ5EgURT2WrB6F",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep21",
+   "titulo": "Burbuja, burbuja, a la bañera",
+   "tipo": "cancion",
+   "archivo": "ep21-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "7l9U1F4HiOjBwVt58NJ2",
+   "reutiliza": "",
+   "fecha": "2026-12-13"
   }
  ]
 }
