@@ -42,3 +42,16 @@ jobs:
             sleep $((5 * i))
           done
           exit 1
+
+  despertar:
+    needs: guardia
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Despertar al controlador (encadena la siguiente fase)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run controlador.yml --repo "${{ github.repository }}" --ref main || true
