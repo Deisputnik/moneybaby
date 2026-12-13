@@ -1,5 +1,5 @@
-# Estado de Moneybaby 🔴
-Actualizado 2026-12-13T11:39:15Z
+# Estado de Moneybaby 🟡
+Actualizado 2026-12-13T11:39:40Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -12,10 +12,10 @@ Actualizado 2026-12-13T11:39:15Z
 | ep07 | cancion | publicado |  |
 | ep08 | cancion | publicado |  |
 | ep09 | cancion | publicado |  |
-| ep10 | cancion | parado | calidad < 90: dura 73s y el mínimo de «cancion» es 120s |
-| ep11 | cancion | parado | calidad < 90: dura 73s y el mínimo de «cancion» es 120s |
-| ep12 | cancion | parado | calidad < 90: dura 73s y el mínimo de «cancion» es 120s |
-| ep13 | cancion | parado | calidad < 90: dura 73s y el mínimo de «cancion» es 120s |
+| ep10 | cancion | render | lanzado render.yml (intento 1) |
+| ep11 | cancion | render | lanzado render.yml (intento 1) |
+| ep12 | cancion | render | lanzado render.yml (intento 1) |
+| ep13 | cancion | render | lanzado render.yml (intento 1) |
 | ep14 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep15 | cancion | render | lanzado render.yml (intento 1) |
 | ep16 | cancion | render | lanzado render.yml (intento 1) |
