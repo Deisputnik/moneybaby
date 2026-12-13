@@ -52,9 +52,13 @@ def main():
         else:
             horas = (estado.ahora() - estado.datetime.datetime.fromisoformat(item["publicado_utc"].replace("Z", "+00:00"))).total_seconds() / 3600
             if horas >= ESPERA_H and (v.get("status") or {}).get("uploadStatus") == "processed":
-                youtube.poner_publico(vid)
-                item.update(estado="publicado", hecho_publico_utc=estado.iso())
-                print("público:", item["id"], item["resultado"].get("enlace"))
+                try:
+                    youtube.poner_publico(vid)
+                    item.update(estado="publicado", hecho_publico_utc=estado.iso())
+                    print("público:", item["id"], item["resultado"].get("enlace"))
+                except Exception as e:  # noqa: BLE001 - un fallo no debe tumbar a los demás ni a la guardia
+                    with open(os.path.join(estado.RAIZ, "equipo", "atascos.md"), "a", encoding="utf-8") as f:
+                        f.write(f"- {estado.iso()} · {item['id']} · guardia: no pudo hacerlo público ({str(e)[:120]}); si es de permisos, renovar el token con el alcance youtube\n")
         with open(ruta, "w", encoding="utf-8") as f:
             json.dump(item, f, ensure_ascii=False, indent=2)
             f.write("\n")
