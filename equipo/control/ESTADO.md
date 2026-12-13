@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-13T11:48:57Z
+Actualizado 2026-12-13T11:49:08Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Actualizado 2026-12-13T11:48:57Z
 | ep12 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep13 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep14 | cancion | cola | calidad ≥ 90: programado en cola/ |
-| ep15 | cancion | calidad | lanzado calidad.yml (intento 1) |
+| ep15 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep16 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep17 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep18 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
