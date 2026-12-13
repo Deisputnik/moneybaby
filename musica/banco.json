@@ -11,6 +11,17 @@
    "modelo": "music_v1",
    "song_id": "G0HCapxMuspopQAqwR7z",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep11",
+   "titulo": "Patitos de goma, ¡cuac, cuac, cuac!",
+   "tipo": "cancion",
+   "archivo": "ep11-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "3pqMd6jXJZqg8rWibW9f",
+   "fecha": "2026-12-13"
   }
  ]
 }
