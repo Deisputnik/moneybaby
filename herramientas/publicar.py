@@ -86,6 +86,14 @@ def procesar(raiz=RAIZ, ahora=None, maximo=MAX_POR_EJECUCION, seco=False, subir=
         try:
             resultado = subir(video, item)
         except Exception as e:  # noqa: BLE001
+            if "uploadLimitExceeded" in str(e):
+                # Límite diario de subidas del canal: no es un fallo del vídeo. No gasta reintentos,
+                # se aplaza 6 h y se deja de intentar el resto en esta pasada.
+                item["programado_utc"] = (ahora + datetime.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+                item["ultimo_error"] = "límite diario de subidas de YouTube; aplazado 6 h"
+                _guardar(ruta, item)
+                informe["omitidos"].append({"id": ident, "motivo": item["ultimo_error"]})
+                break
             item["reintentos"] = item.get("reintentos", 0) + 1
             item["ultimo_error"] = str(e)[:300]
             _guardar(ruta, item)

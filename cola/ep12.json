@@ -14,5 +14,6 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "reintentos": 0
 }
