@@ -1,7 +1,7 @@
 {
   "id": "ep10-short",
   "video": "ep10-short.mp4",
-  "programado_utc": "2026-12-13T12:16:47Z",
+  "programado_utc": "2026-12-13T18:18:32Z",
   "youtube": {
     "titulo": "A recoger los juguetes | Pompi y la Pandilla Burbuja #Shorts",
     "descripcion": "A recoger los juguetes: un trocito de la canción de Pompi, Plum y Doti.\n\nRecoge, recoge, cada cosa en su lugar,\nlos patitos a la caja, ¡a guardar, a guardar!\nEntre todos ayudamos y es más fácil terminar,\ny después a descansar.\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.\n\n#Shorts #CancionesInfantiles",
@@ -17,5 +17,6 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "ultimo_error": "límite diario de subidas o de cuota de YouTube; aplazado 6 h"
 }
