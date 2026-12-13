@@ -2,5 +2,7 @@
   "fase": "cola",
   "desde": "2026-12-13T22:15:34Z",
   "intentos": {},
-  "nota": "calidad ≥ 90: programado en cola/"
+  "nota": "calidad ≥ 90: programado en cola/",
+  "short_intentos": 1,
+  "short_lanzado": "2026-12-13T22:15:52Z"
 }
