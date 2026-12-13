@@ -165,6 +165,14 @@ def poner_publico(video_id):
     return {"estado": "publico", "video_id": video_id}
 
 
+def poner_privado(video_id):
+    tok = token_acceso()
+    cuerpo = json.dumps({"id": video_id, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": True,
+                                                    "containsSyntheticMedia": True}}).encode()
+    _peticion(f"{API}/videos?part=status", cuerpo, {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, metodo="PUT")
+    return {"estado": "privado", "video_id": video_id}
+
+
 if __name__ == "__main__":
     orden = sys.argv[1] if len(sys.argv) > 1 else "comprobar"
     if orden == "comprobar":
