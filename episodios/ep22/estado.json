@@ -1,9 +1,6 @@
 {
-  "fase": "calidad",
-  "desde": "2026-12-13T22:19:02Z",
-  "intentos": {
-    "calidad": 2
-  },
-  "nota": "lanzado calidad.yml (intento 2)",
-  "lanzado": "2026-12-13T23:29:49Z"
+  "fase": "cola",
+  "desde": "2026-12-13T23:30:30Z",
+  "intentos": {},
+  "nota": "calidad ≥ 90: programado en cola/"
 }
