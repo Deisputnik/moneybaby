@@ -1,0 +1,22 @@
+name: Saldo ElevenLabs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  saldo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - name: Créditos libres (sin mostrar la clave)
+        run: |
+          curl -s -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user/subscription | python3 -c "
+          import json,sys,datetime
+          d=json.load(sys.stdin)
+          if 'character_limit' not in d: print('ERROR', str(d)[:200]); sys.exit(1)
+          print('plan', d.get('tier'), '| limite', d['character_limit'], '| usados', d['character_count'], '| LIBRES', d['character_limit']-d['character_count'], '| renueva', datetime.datetime.utcfromtimestamp(d.get('next_character_count_reset_unix',0)).isoformat())"
