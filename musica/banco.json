@@ -22,6 +22,17 @@
    "modelo": "music_v1",
    "song_id": "3pqMd6jXJZqg8rWibW9f",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep12",
+   "titulo": "A comer fruta, ¡qué rica!",
+   "tipo": "cancion",
+   "archivo": "ep12-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "A2jAmh7Gazv2UF45yj0K",
+   "fecha": "2026-12-13"
   }
  ]
 }
