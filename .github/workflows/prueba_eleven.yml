@@ -1,0 +1,22 @@
+name: Prueba ElevenLabs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - name: Comprobar clave y voz (texto de 4 letras)
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" -H "xi-api-key: ${ELEVENLABS_API_KEY}" https://api.elevenlabs.io/v1/voices/lK0ONLTrmcFYJ2Of0rej)
+          echo "voz Candela visible: HTTP $code"
+          code2=$(curl -s -o /tmp/t.mp3 -w "%{http_code}" -X POST -H "xi-api-key: ${ELEVENLABS_API_KEY}" -H "Content-Type: application/json" -d '{"text":"Hola","model_id":"eleven_v3"}' https://api.elevenlabs.io/v1/text-to-speech/lK0ONLTrmcFYJ2Of0rej)
+          echo "texto a voz: HTTP $code2 ($(stat -c%s /tmp/t.mp3) bytes)"
+          [ "$code2" = "200" ]
