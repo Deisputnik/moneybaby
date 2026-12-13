@@ -35,7 +35,15 @@ jobs:
           audio=$(python3 -c "import json;print(json.load(open('episodios/$id/spec.json')).get('audio',''))")
           mkdir -p voz_out
           modo=voz
-          if [ "$audio" = "cancion" ]; then
+          reuso=$(python3 -c "import json;print(json.load(open('episodios/$id/spec.json')).get('musica_de',''))")
+          if [ "$audio" = "cancion" ] && [ -n "$reuso" ]; then
+            # Reutilizar una canción ya compuesta (banco de música): no se gastan créditos de ElevenLabs
+            if gh release download voz -p "$reuso-musica.mp3" -p "$reuso-secciones.json" -D voz_out --clobber && [ -s "voz_out/$reuso-musica.mp3" ]; then
+              mv "voz_out/$reuso-musica.mp3" voz_out/musica.mp3; mv "voz_out/$reuso-secciones.json" voz_out/secciones.json
+              modo=cancion; echo "canción reutilizada de $reuso (0 créditos)"
+            else echo "::warning::no se pudo reutilizar $reuso: se compone una nueva"; fi
+          fi
+          if [ "$audio" = "cancion" ] && [ "$modo" = "voz" ]; then
             if python3 herramientas/musica_api.py "$id" voz_out; then modo=cancion; else echo "::warning::sin canción: se usa la voz hablada"; fi
           fi
           if [ "$modo" = "voz" ]; then python3 herramientas/voces.py "$id" voz_out; fi

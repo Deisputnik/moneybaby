@@ -12,6 +12,9 @@
 - `musica/banco.json` guarda el registro de cada pista: episodio, título, tipo (canción o nana), archivo, duración, modelo, `song_id` de ElevenLabs y fecha. Los mp3 viven en la release `voz` (no van en git).
 - Se rotan entre episodios y se reutilizan en compilados y karaokes; no se repite la misma canción en episodios consecutivos.
 
+## Reutilizar canciones (orden del dueño, 13/12/2026)
+No hay que componer una canción nueva para cada vídeo: gasta créditos de ElevenLabs. Las canciones se guardan (release `voz` + `musica/banco.json`) y se reutilizan. En el `spec.json` de un episodio con la **misma letra** que otro ya compuesto se pone `"musica_de": "epNN"`: `voces.yml` copia esa canción del banco y no llama a la API (0 créditos). Sirve para versiones con otro escenario o personajes, karaokes, nanas repetidas y compilados. Los Shorts ya salen de la canción del propio episodio, sin créditos extra. Solo se compone una nueva cuando la letra es nueva.
+
 ## Licencia (anotada también en la Biblia §12)
 Generada con ElevenLabs Music con **plan de pago** (Starter o superior): licencia comercial, uso en YouTube monetizado permitido (excluye cine, TV y videojuegos de gran estudio). Lo generado durante una suscripción de pago se puede usar comercialmente sin límite de tiempo. La letra es propia de Moneybaby.
 

@@ -27,7 +27,7 @@ def registrar(ident, carpeta):
     b["pistas"] = [p for p in b["pistas"] if p["episodio"] != ident]
     b["pistas"].append({"episodio": ident, "titulo": spec["titulo_corto"], "tipo": "nana" if spec.get("musica_suave") else "cancion",
                         "archivo": f"{ident}-musica.mp3", "release": "voz", "duracion_s": sec["duracion"], "modelo": sec.get("modelo", ""),
-                        "song_id": sec.get("song_id", ""), "fecha": datetime.date.today().isoformat()})
+                        "song_id": sec.get("song_id", ""), "reutiliza": spec.get("musica_de", ""), "fecha": datetime.date.today().isoformat()})
     b["pistas"].sort(key=lambda p: p["episodio"])
     os.makedirs(os.path.dirname(RUTA), exist_ok=True)
     with open(RUTA, "w", encoding="utf-8") as f:
