@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-13T21:29:55Z
+Actualizado 2026-12-13T22:10:14Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Actualizado 2026-12-13T21:29:55Z
 | ep14 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep15 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep16 | cancion | cola | calidad ≥ 90: programado en cola/ |
-| ep17 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep17 | cancion | voz | lanzado voces.yml (intento 1) |
 | ep18 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep19 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep20 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
@@ -29,3 +29,6 @@ Actualizado 2026-12-13T21:29:55Z
 | ep24 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep25 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep26 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep27 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep28 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep29 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
