@@ -1,0 +1,65 @@
+name: Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Episodio del que sacar el Short (p. ej. ep14)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-${{ inputs.id }}
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libcairo2 ffmpeg >/dev/null
+          pip install -q numpy cairocffi
+          mkdir -p ~/.fonts && cp video/fuentes/*.ttf ~/.fonts/ && fc-cache -f
+      - name: Canción del episodio
+        run: |
+          mkdir -p voz_in
+          gh release download voz --pattern "${{ inputs.id }}-musica.mp3" --pattern "${{ inputs.id }}-secciones.json" --dir voz_in
+          mv "voz_in/${{ inputs.id }}-secciones.json" voz_in/secciones.json
+          ffmpeg -y -loglevel error -i "voz_in/${{ inputs.id }}-musica.mp3" -ar 44100 -ac 1 voz_in/musica.wav
+      - name: Render vertical (720x1280)
+        run: python3 -I video/montar.py episodios/${{ inputs.id }}/spec.json voz_in "${{ inputs.id }}-short.mp4" --vertical
+      - name: Comprobar el Short (vertical, entre 15 y 59 s, con audio)
+        run: |
+          f="${{ inputs.id }}-short.mp4"
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          s=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 "$f")
+          a=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_type -of csv=p=0 "$f")
+          echo "duración=$d tamaño=$s audio=$a"
+          python3 -c "import sys; d=float('$d'); sys.exit(0 if 15<=d<=59.5 and '$s'=='720x1280' and '$a'=='audio' else 1)"
+      - name: Subir a la release cola
+        run: |
+          gh release view cola >/dev/null 2>&1 || gh release create cola --prerelease --title "cola" --notes "Vídeos pendientes de subir. Los borra el publicador."
+          gh release upload cola "${{ inputs.id }}-short.mp4" --clobber
+
+  despertar:
+    needs: short
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Despertar al controlador (programa el Short en la cola)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run controlador.yml --repo "${{ github.repository }}" --ref main || true

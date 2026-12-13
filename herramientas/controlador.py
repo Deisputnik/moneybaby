@@ -22,6 +22,7 @@ INTERVALO_H = 6          # horas entre subidas programadas (≈4 al día; YouTub
 MAX_EN_PRODUCCION = 3    # episodios a la vez entre voz y cola: no se gastan créditos de voz por delante de lo que se puede publicar
 ESPERA_REINTENTO_MIN = 40
 MAX_LANZAMIENTOS = 3
+INTERVALO_SHORT_H = 8     # horas entre Shorts: la cuota de la API (≈6 subidas al día entre largos y Shorts) manda
 
 
 def gh(*args):
@@ -74,6 +75,8 @@ def programar(ident, spec):
     D = estado.datetime
     hora = estado.ahora()
     for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")) + glob.glob(os.path.join(RAIZ, "publicados", "*.json")):
+        if ruta.endswith("-short.json"):
+            continue
         try:
             d = D.datetime.fromisoformat(json.load(open(ruta, encoding="utf-8"))["programado_utc"].replace("Z", "+00:00"))
             hora = max(hora, d + D.timedelta(hours=INTERVALO_H))
@@ -84,6 +87,61 @@ def programar(ident, spec):
         json.dump(item, f, ensure_ascii=False, indent=2)
         f.write("\n")
     return item
+
+
+def programar_short(ident, spec):
+    """Escribe cola/<id>-short.json: un Short vertical del episodio, a ≥ 8 h del anterior Short."""
+    D = estado.datetime
+    hora = estado.ahora()
+    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*-short.json")) + glob.glob(os.path.join(RAIZ, "publicados", "*-short.json")):
+        try:
+            d = D.datetime.fromisoformat(json.load(open(ruta, encoding="utf-8"))["programado_utc"].replace("Z", "+00:00"))
+            hora = max(hora, d + D.timedelta(hours=INTERVALO_SHORT_H))
+        except Exception:  # noqa: BLE001
+            pass
+    yt = spec["youtube"]
+    corto = spec.get("titulo_corto", "Canción")
+    estribillo = [l for l in spec["partes"].get("estribillo", [])][:4]
+    desc = (f"{corto}: un trocito de la canción de Pompi, Plum y Doti.\n\n" + "\n".join(estribillo) +
+            "\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.\n\n#Shorts #CancionesInfantiles")
+    item = {"id": f"{ident}-short", "video": f"{ident}-short.mp4", "programado_utc": estado.iso(hora),
+            "youtube": {"titulo": f"{corto} | Pompi y la Pandilla Burbuja #Shorts"[:100], "descripcion": desc,
+                        "etiquetas": list(yt.get("etiquetas", []))[:10] + ["shorts", "canciones infantiles"],
+                        "privacidad": yt.get("privacidad", "private")}}
+    with open(os.path.join(RAIZ, "cola", f"{ident}-short.json"), "w", encoding="utf-8") as f:
+        json.dump(item, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return item
+
+
+def gestionar_shorts(ids, fases, voz, cola):
+    """Un Short por episodio con canción nueva, cuando su episodio largo ya está en cola o publicado.
+    Si el vídeo vertical existe en la release, se programa; si no, se lanza shorts.yml (uno por pasada)."""
+    lanzado = False
+    for ident in ids:
+        spec = estado.leer(ident, "spec.json")
+        if fases.get(ident) not in ("cola", "publicado") or spec.get("audio") != "cancion" or f"{ident}-musica.mp3" not in voz:
+            continue
+        if any(os.path.isfile(os.path.join(RAIZ, d, f"{ident}-short.json")) for d in ("cola", "publicados")):
+            continue
+        if f"{ident}-short.mp4" in cola:
+            programar_short(ident, spec)
+            continue
+        est = estado.leer(ident) or {"fase": fases[ident], "intentos": {}}
+        n = est.get("short_intentos", 0)
+        ult = est.get("short_lanzado")
+        reciente = ult and (estado.ahora() - estado.datetime.datetime.fromisoformat(ult.replace("Z", "+00:00"))).total_seconds() < ESPERA_REINTENTO_MIN * 60
+        if reciente or lanzado:
+            continue
+        if n >= MAX_LANZAMIENTOS:
+            anotar_atasco(ident, "short", f"shorts.yml relanzado {n} veces sin avanzar")
+            continue
+        ok, err = lanzar("shorts.yml", ident)
+        est["short_intentos"], est["short_lanzado"] = n + 1, estado.iso()
+        estado.escribir(ident, est)
+        lanzado = True
+        if not ok:
+            anotar_atasco(ident, "short", f"no se pudo lanzar shorts.yml: {err[:120]}")
 
 
 def anotar_atasco(ident, fase, motivo):
@@ -144,6 +202,7 @@ def main():
         est["nota"] = nota
         estado.escribir(ident, est)
         filas.append((ident, spec.get("tipo", ""), fase, nota))
+    gestionar_shorts(ids, fases, voz, cola)
     # publicar lo que ya toca (en vez de esperar al reloj de publicar.yml)
     ahora = estado.ahora()
     for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")):
