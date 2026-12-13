@@ -1,9 +1,9 @@
 {
   "fase": "render",
-  "desde": "2026-12-13T11:30:02Z",
+  "desde": "2026-12-13T11:30:17Z",
   "intentos": {
     "render": 1
   },
   "nota": "lanzado render.yml (intento 1)",
-  "lanzado": "2026-12-13T11:30:03Z"
+  "lanzado": "2026-12-13T11:30:18Z"
 }
