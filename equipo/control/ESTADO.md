@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-13T16:29:57Z
+Actualizado 2026-12-13T17:13:41Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -23,3 +23,9 @@ Actualizado 2026-12-13T16:29:57Z
 | ep18 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep19 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep20 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep21 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep22 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep23 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep24 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep25 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep26 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
