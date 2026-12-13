@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-13T11:29:45Z
+Actualizado 2026-12-13T11:30:05Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -12,9 +12,9 @@ Actualizado 2026-12-13T11:29:45Z
 | ep07 | cancion | publicado |  |
 | ep08 | cancion | publicado |  |
 | ep09 | cancion | publicado |  |
-| ep10 | cancion | render | lanzado render.yml (intento 1) |
-| ep11 | cancion | voz | lanzado voces.yml (intento 1) |
-| ep12 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
+| ep10 | cancion | calidad | lanzado calidad.yml (intento 1) |
+| ep11 | cancion | render | lanzado render.yml (intento 1) |
+| ep12 | cancion | voz | lanzado voces.yml (intento 1) |
 | ep13 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep14 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
 | ep15 | cancion | voz | en espera: ya hay episodios en producción (se empieza cuando salga alguno) |
