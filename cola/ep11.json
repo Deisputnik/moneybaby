@@ -14,5 +14,7 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "reintentos": 1,
+  "ultimo_error": "YouTube HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitE"
 }
