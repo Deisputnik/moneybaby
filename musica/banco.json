@@ -55,6 +55,17 @@
    "modelo": "music_v1",
    "song_id": "upbhyL6UNAamvmcEd3si",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep15",
+   "titulo": "Hoy llueve, hoy hace sol",
+   "tipo": "cancion",
+   "archivo": "ep15-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "F1VJkdNR71bYUhEWzUjP",
+   "fecha": "2026-12-13"
   }
  ]
 }
