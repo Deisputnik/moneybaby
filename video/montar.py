@@ -93,6 +93,40 @@ def mezcla(items, dur, suave=False):
     return sal.astype(np.float32), voz
 
 
+def plan_cancion(audios, spec):
+    """Modo canción: una pista con melodía real (ElevenLabs Music) + secciones.json con sus tiempos.
+    Devuelve items (letra por sección), duración, audio mono, señal de «voz» para la boca y la duración del título."""
+    import json
+    sec = json.load(open(os.path.join(audios, "secciones.json"), encoding="utf-8"))
+    x = leer(os.path.join(audios, "musica.wav"))
+    dur1 = len(x) / SR
+    rep = max(1, int(spec.get("repeticiones", 1)))
+    x = np.tile(x, rep)
+    items, mascara = [], np.zeros(len(x), dtype=np.float32)
+    for r in range(rep):
+        for s in sec["secciones"]:
+            if not s["lineas"]:
+                continue
+            a, b = r * dur1 + s["t0"] + 0.45, r * dur1 + s["t1"] - 0.7
+            items.append({"nombre": s["nombre"], "voz": (a, b), "lineas": s["lineas"], "t0": a})
+            mascara[int(a * SR):int(b * SR)] = 1
+    n = int(0.15 * SR)
+    mascara = np.convolve(mascara, np.ones(n) / n, mode="same")
+    dur = len(x) / SR
+    # la boca sigue la energía de la mezcla en la banda de la voz, solo dentro de las secciones cantadas
+    ban = x
+    env = np.sqrt(np.convolve(ban * ban, np.ones(int(.05 * SR)) / int(.05 * SR), mode="same"))
+    ref = np.percentile(env[mascara > .5], 90) if (mascara > .5).any() else 0.1
+    voz = (x * mascara * (0.075 / max(ref, 1e-4))).astype(np.float32)
+    sal = x.copy()
+    f = int(1.0 * SR)
+    sal[:f] *= np.linspace(0, 1, f)
+    sal[-f:] *= np.linspace(1, 0, f)
+    sal = sal / max(np.max(np.abs(sal)), 1e-4) * 0.89
+    intro = next((s["t1"] for s in sec["secciones"] if s["lineas"] == [] and s["t0"] == 0), 4.0)
+    return items, dur, sal.astype(np.float32), voz, min(max(intro, 3.0), 6.0)
+
+
 def guardar_wav(x, ruta):
     with wave.open(ruta, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
@@ -107,8 +141,13 @@ def main():
     audios, salida = sys.argv[2], sys.argv[3]
     prueba = float(sys.argv[sys.argv.index("--prueba") + 1]) if "--prueba" in sys.argv else None
     pasadas = int(spec.get("pasadas", 2))
-    items, dur = plan(audios, pasadas)
-    sal, voz = mezcla(items, dur, bool(spec.get("musica_suave")))
+    if os.path.isfile(os.path.join(audios, "secciones.json")) and os.path.isfile(os.path.join(audios, "musica.wav")):
+        items, dur, sal, voz, t_tit = plan_cancion(audios, spec)
+        print("modo canción:", round(dur, 1), "s,", len(items), "tramos cantados")
+    else:
+        items, dur = plan(audios, pasadas)
+        sal, voz = mezcla(items, dur, bool(spec.get("musica_suave")))
+        t_tit = 2 * BAR
     tmp = os.path.splitext(salida)[0] + "_audio.wav"
     guardar_wav(sal, tmp)
     lineas = [(l, it) for it in items for l in tiempos_linea(it)]
@@ -134,7 +173,7 @@ def main():
         E.cascada(c, t)
         burb.dibujar(c, t)
         i = min(len(env) - 1, int(t * SR))
-        boca = float(env[i]) / 0.09
+        boca = min(1.25, float(env[i]) / 0.09)
         for nombre, x, y, r, fase in [("plum", 330, 385, 96, 1.1), ("pompi", 640, 372, 132, 0.0), ("doti", 950, 380, 112, 2.2)]:
             parp = ((t + fase) % 3.4) < 0.14
             E.personaje(c, nombre, x, y, r, t, boca * (0.8 if nombre != "pompi" else 1), fase, parp)
@@ -149,8 +188,8 @@ def main():
         if activa:
             prog = sum(1 if t >= b else (max(0, (t - a) / (b - a)) if t > a else 0) for a, b in activa["marcas"])
             E.lirica(c, activa["palabras"], prog, t - activa["t0"])
-        if t < 2 * BAR:
-            E.titulo(c, TITULO, t, min(1, t / .6) * (1 if t < 2 * BAR - .8 else max(0, (2 * BAR - t) / .8)))
+        if t < t_tit:
+            E.titulo(c, TITULO, t, min(1, t / .6) * (1 if t < t_tit - .8 else max(0, (t_tit - t) / .8)))
         surf.flush()
         p.stdin.write(bytes(surf.get_data()))
     p.stdin.close()

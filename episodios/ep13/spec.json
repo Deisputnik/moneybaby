@@ -39,7 +39,7 @@
   },
   "youtube": {
     "titulo": "Pompi y la Pandilla Burbuja | Por favor y gracias, palabras mágicas | Canciones Infantiles",
-    "descripcion": "Pompi, Plum y Doti aprenden dos palabras mágicas que abren todas las puertas: por favor y gracias.\n\nLETRA\n\nPor favor, por favor, es una palabra mágica,\ngracias, gracias, también lo es.\nSi pido con cariño y doy las gracias,\ntodo el mundo sonríe otra vez.\n\nPompi quiere el jabón y dice: por favor,\nPlum se lo pasa, y él responde: ¡gracias!\n\nDoti presta su pincel con una sonrisa,\ny Plum le contesta: ¡muchas gracias, amiga!\n\nLas palabras bonitas son como burbujas,\n¡flotan por el aire y alegran el día!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "descripcion": "Pompi, Plum y Doti aprenden dos palabras mágicas que abren todas las puertas: por favor y gracias.\n\nLETRA\n\nPor favor, por favor, es una palabra mágica,\ngracias, gracias, también lo es.\nSi pido con cariño y doy las gracias,\ntodo el mundo sonríe otra vez.\n\nPompi quiere el jabón y dice: por favor,\nPlum se lo pasa, y él responde: ¡gracias!\n\nDoti presta su pincel con una sonrisa,\ny Plum le contesta: ¡muchas gracias, amiga!\n\nLas palabras bonitas son como burbujas,\n¡flotan por el aire y alegran el día!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
     "etiquetas": [
       "por favor y gracias",
       "buenos modales",
@@ -50,5 +50,6 @@
     ],
     "privacidad": "public"
   },
-  "letra_revisada": true
+  "letra_revisada": true,
+  "audio": "cancion"
 }

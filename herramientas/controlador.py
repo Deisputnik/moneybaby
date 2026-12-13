@@ -44,17 +44,27 @@ def lanzar(workflow, ident=None, extra=()):
     return rc == 0, err
 
 
+def audio_listo(ident, spec, voz):
+    """Con «audio»: «cancion» hace falta la canción compuesta (o la marca de que se cayó a la voz hablada)."""
+    partes = all(f"{ident}-{p}.mp3" in voz for p in spec["partes"])
+    if spec.get("audio") == "cancion":
+        return f"{ident}-musica.mp3" in voz or (partes and f"{ident}-voz-hablada.flag" in voz)
+    return partes
+
+
 def fase_de(ident, spec, voz, cola):
     if os.path.isfile(os.path.join(RAIZ, "publicados", f"{ident}.json")):
         return "publicado"
     if os.path.isfile(os.path.join(RAIZ, "cola", f"{ident}.json")):
         return "cola"
+    if spec.get("audio") == "cancion" and not audio_listo(ident, spec, voz):
+        return "voz"
     cal = estado.leer(ident, "calidad.json")
     if f"{ident}.mp4" in cola:
         if not cal:
             return "calidad"
         return "cola_pendiente" if cal.get("ok") else "parado"
-    if all(f"{ident}-{p}.mp3" in voz for p in spec["partes"]):
+    if audio_listo(ident, spec, voz):
         return "render"
     return "voz"
 

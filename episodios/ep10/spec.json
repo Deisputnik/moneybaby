@@ -39,7 +39,7 @@
   },
   "youtube": {
     "titulo": "Pompi y la Pandilla Burbuja | A recoger los juguetes | Canciones Infantiles",
-    "descripcion": "¡Pompi, Plum y Doti recogen los juguetes cantando! Una canción para aprender a ordenar y a ayudar.\n\nLETRA\n\nRecoge, recoge, cada cosa en su lugar,\nlos patitos a la caja, ¡a guardar, a guardar!\nEntre todos ayudamos y es más fácil terminar,\ny después a descansar.\n\nLas pelotas en el cesto, los libros en su sitio,\nlos muñecos a la cama, ¡qué bien lo he hecho!\n\nPompi recoge uno, Plum recoge dos,\nDoti recoge tres, ¡y se acabó!\n\nOrdenar es ayudar, ordenar es jugar,\n¡con una canción todo se hace mejor!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "descripcion": "¡Pompi, Plum y Doti recogen los juguetes cantando! Una canción para aprender a ordenar y a ayudar.\n\nLETRA\n\nRecoge, recoge, cada cosa en su lugar,\nlos patitos a la caja, ¡a guardar, a guardar!\nEntre todos ayudamos y es más fácil terminar,\ny después a descansar.\n\nLas pelotas en el cesto, los libros en su sitio,\nlos muñecos a la cama, ¡qué bien lo he hecho!\n\nPompi recoge uno, Plum recoge dos,\nDoti recoge tres, ¡y se acabó!\n\nOrdenar es ayudar, ordenar es jugar,\n¡con una canción todo se hace mejor!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
     "etiquetas": [
       "canciones infantiles",
       "recoger los juguetes",
@@ -51,5 +51,6 @@
     ],
     "privacidad": "public"
   },
-  "letra_revisada": true
+  "letra_revisada": true,
+  "audio": "cancion"
 }

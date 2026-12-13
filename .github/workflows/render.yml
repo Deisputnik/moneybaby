@@ -33,11 +33,17 @@ jobs:
       - name: Voces
         run: |
           mkdir -p voz_in
-          gh release download voz --pattern "${{ inputs.id }}-*.mp3" --dir voz_in
-          for f in voz_in/${{ inputs.id }}-*.mp3; do
-            n=$(basename "$f" .mp3); n=${n#${{ inputs.id }}-}
-            ffmpeg -y -loglevel error -i "$f" -ar 44100 -ac 1 "voz_in/$n.wav"
-          done
+          gh release download voz --pattern "${{ inputs.id }}-*.mp3" --pattern "${{ inputs.id }}-secciones.json" --dir voz_in
+          if [ -f "voz_in/${{ inputs.id }}-secciones.json" ] && [ -f "voz_in/${{ inputs.id }}-musica.mp3" ]; then
+            mv "voz_in/${{ inputs.id }}-secciones.json" voz_in/secciones.json
+            ffmpeg -y -loglevel error -i "voz_in/${{ inputs.id }}-musica.mp3" -ar 44100 -ac 1 voz_in/musica.wav
+          else
+            rm -f "voz_in/${{ inputs.id }}-secciones.json" "voz_in/${{ inputs.id }}-musica.mp3"
+            for f in voz_in/${{ inputs.id }}-*.mp3; do
+              n=$(basename "$f" .mp3); n=${n#${{ inputs.id }}-}
+              ffmpeg -y -loglevel error -i "$f" -ar 44100 -ac 1 "voz_in/$n.wav"
+            done
+          fi
       - name: Render
         run: python3 -I video/montar.py episodios/${{ inputs.id }}/spec.json voz_in "${{ inputs.id }}.mp4"
       - name: Subir a la release cola

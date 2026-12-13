@@ -39,7 +39,7 @@
   },
   "youtube": {
     "titulo": "Pompi y la Pandilla Burbuja | A comer fruta, ¡qué rica! | Canciones Infantiles",
-    "descripcion": "Una canción para descubrir frutas de colores con Pompi, Plum y Doti. ¡Probar cosas nuevas es divertido!\n\nLETRA\n\nManzana, naranja, plátano y fresa,\n¡qué rica la fruta, qué rica y qué fresca!\nUn trocito aquí, un trocito allá,\nla fruta de colores me hace brillar.\n\nPompi prueba la pera con cara de duda,\ny sonríe feliz: ¡qué dulce y qué jugosa!\n\nPlum corta las uvas en trozos pequeños,\ny Doti las cuenta: ¡son veinte, qué bueno!\n\nProbar cosas nuevas es una aventura,\n¡y la fruta me da mucha fuerza y ternura!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "descripcion": "Una canción para descubrir frutas de colores con Pompi, Plum y Doti. ¡Probar cosas nuevas es divertido!\n\nLETRA\n\nManzana, naranja, plátano y fresa,\n¡qué rica la fruta, qué rica y qué fresca!\nUn trocito aquí, un trocito allá,\nla fruta de colores me hace brillar.\n\nPompi prueba la pera con cara de duda,\ny sonríe feliz: ¡qué dulce y qué jugosa!\n\nPlum corta las uvas en trozos pequeños,\ny Doti las cuenta: ¡son veinte, qué bueno!\n\nProbar cosas nuevas es una aventura,\n¡y la fruta me da mucha fuerza y ternura!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
     "etiquetas": [
       "fruta",
       "comer sano para niños",
@@ -50,5 +50,6 @@
     ],
     "privacidad": "public"
   },
-  "letra_revisada": true
+  "letra_revisada": true,
+  "audio": "cancion"
 }

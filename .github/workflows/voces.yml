@@ -26,15 +26,44 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Generar voces
-        run: python3 herramientas/voces.py "${{ inputs.id }}" voz_out
+      - name: Instalar ffmpeg (mide la duración de la canción)
+        run: command -v ffprobe >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Generar la canción (melodía real) o, sin créditos, la voz de siempre
+        id: gen
+        run: |
+          id="${{ inputs.id }}"
+          audio=$(python3 -c "import json;print(json.load(open('episodios/$id/spec.json')).get('audio',''))")
+          mkdir -p voz_out
+          modo=voz
+          if [ "$audio" = "cancion" ]; then
+            if python3 herramientas/musica_api.py "$id" voz_out; then modo=cancion; else echo "::warning::sin canción: se usa la voz hablada"; fi
+          fi
+          if [ "$modo" = "voz" ]; then python3 herramientas/voces.py "$id" voz_out; fi
+          echo "modo=$modo" >> "$GITHUB_OUTPUT"
       - name: Subir a la release voz
         run: |
-          gh release view voz >/dev/null 2>&1 || gh release create voz --prerelease --title "voz" --notes "Voces de los episodios (no van en git)."
-          for f in voz_out/*.mp3; do
-            cp "$f" "voz_out/${{ inputs.id }}-$(basename "$f")"
-            gh release upload voz "voz_out/${{ inputs.id }}-$(basename "$f")" --clobber
+          id="${{ inputs.id }}"
+          gh release view voz >/dev/null 2>&1 || gh release create voz --prerelease --title "voz" --notes "Voces y canciones de los episodios (no van en git)."
+          for f in voz_out/*.mp3 voz_out/*.json; do
+            cp "$f" "voz_out/$id-$(basename "$f")"
+            gh release upload voz "voz_out/$id-$(basename "$f")" --clobber
           done
+          if [ "${{ steps.gen.outputs.modo }}" = "voz" ]; then
+            echo "voz hablada (sin canción)" > voz_out/flag.txt
+            cp voz_out/flag.txt "voz_out/$id-voz-hablada.flag"
+            gh release upload voz "voz_out/$id-voz-hablada.flag" --clobber
+          fi
+      - name: Invalidar el vídeo anterior y anotar la pista en el banco
+        if: ${{ steps.gen.outputs.modo == 'cancion' }}
+        run: |
+          id="${{ inputs.id }}"
+          gh release delete-asset cola "$id.mp4" -y || true
+          git config user.name "moneybaby-bot"; git config user.email "bot@users.noreply.github.com"
+          git rm -q --ignore-unmatch "episodios/$id/calidad.json" "cola/$id.json"
+          python3 herramientas/banco.py registrar "$id" voz_out
+          git add musica/banco.json
+          git commit -q -m "Música: $id compuesta y anotada en el banco [skip ci]" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break || sleep 4; done
 
   despertar:
     needs: voces

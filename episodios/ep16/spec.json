@@ -39,7 +39,7 @@
   },
   "youtube": {
     "titulo": "Pompi y la Pandilla Burbuja | Cuidamos el agua | Canciones Infantiles",
-    "descripcion": "Una canción para aprender a cuidar el agua: cerrar el grifo y no malgastarla.\n\nLETRA\n\nGota a gota, gota a gota, el agua hay que cuidar,\ncierro el grifo mientras me froto, ¡qué fácil de hacer!\nEl agua es un tesoro, no la dejo correr,\n¡gota a gota, gota a gota, la sé aprovechar!\n\nPompi se lava los dientes con calma\ny cierra el grifo, ¡clic!, para no gastar.\n\nPlum recoge el agua de lluvia en un cubo,\ny riega las flores, ¡qué bien que se ven!\n\nSi cuidamos el agua, cuidamos el mundo,\n¡y todos los peces nadan contentos!\n\nCanción original de Moneybaby. Imágenes y voz creadas con inteligencia artificial.",
+    "descripcion": "Una canción para aprender a cuidar el agua: cerrar el grifo y no malgastarla.\n\nLETRA\n\nGota a gota, gota a gota, el agua hay que cuidar,\ncierro el grifo mientras me froto, ¡qué fácil de hacer!\nEl agua es un tesoro, no la dejo correr,\n¡gota a gota, gota a gota, la sé aprovechar!\n\nPompi se lava los dientes con calma\ny cierra el grifo, ¡clic!, para no gastar.\n\nPlum recoge el agua de lluvia en un cubo,\ny riega las flores, ¡qué bien que se ven!\n\nSi cuidamos el agua, cuidamos el mundo,\n¡y todos los peces nadan contentos!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
     "etiquetas": [
       "cuidar el agua",
       "el medio ambiente para niños",
@@ -50,5 +50,6 @@
     ],
     "privacidad": "public"
   },
-  "letra_revisada": true
+  "letra_revisada": true,
+  "audio": "cancion"
 }
