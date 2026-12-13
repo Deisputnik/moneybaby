@@ -145,6 +145,18 @@
    "song_id": "4zHjfx5HtrpBek56wRcI",
    "reutiliza": "",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep23",
+   "titulo": "Compartir es divertido",
+   "tipo": "cancion",
+   "archivo": "ep23-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "qHrEioof3khSMWZUEQb5",
+   "reutiliza": "",
+   "fecha": "2026-12-13"
   }
  ]
 }
