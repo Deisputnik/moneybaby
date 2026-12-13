@@ -1,0 +1,11 @@
+{
+  "nota": 75,
+  "ok": false,
+  "duracion": 72.8,
+  "lufs": -14.6,
+  "pico": -1.0,
+  "fallos": [
+    "dura 73s y el mínimo de «cancion» es 120s"
+  ],
+  "revisado": "2026-12-13T11:30:29Z"
+}
