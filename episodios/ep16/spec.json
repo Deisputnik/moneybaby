@@ -51,5 +51,14 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "gota",
+      "pez",
+      "barco"
+    ]
+  },
+  "miniatura_texto": "¡CUIDA EL AGUA!"
 }

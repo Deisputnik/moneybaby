@@ -51,5 +51,14 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "sol",
+    "objetos": [
+      "barco",
+      "pez",
+      "sol"
+    ]
+  },
+  "miniatura_texto": "¡EN BARCA!"
 }

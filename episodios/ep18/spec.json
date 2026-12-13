@@ -51,5 +51,14 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "pez",
+      "corazon",
+      "pelota"
+    ]
+  },
+  "miniatura_texto": "¡AMIGO NUEVO!"
 }

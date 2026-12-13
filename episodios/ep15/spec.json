@@ -51,5 +51,14 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "lluvia",
+    "objetos": [
+      "gota",
+      "nube",
+      "sol"
+    ]
+  },
+  "miniatura_texto": "¡SOL Y LLUVIA!"
 }

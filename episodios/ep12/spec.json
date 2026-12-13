@@ -51,5 +51,17 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "sol",
+    "objetos": [
+      "manzana",
+      "pera",
+      "fresa",
+      "platano",
+      "naranja",
+      "uvas"
+    ]
+  },
+  "miniatura_texto": "¡A COMER FRUTA!"
 }

@@ -100,7 +100,7 @@ def plan_cancion(audios, spec):
     sec = json.load(open(os.path.join(audios, "secciones.json"), encoding="utf-8"))
     x = leer(os.path.join(audios, "musica.wav"))
     dur1 = len(x) / SR
-    rep = max(1, int(spec.get("repeticiones", 1)))
+    rep = int(spec.get("repeticiones") or max(1, math.ceil(125 / dur1)))   # la canción se repite hasta pasar de 2 min
     x = np.tile(x, rep)
     items, mascara = [], np.zeros(len(x), dtype=np.float32)
     for r in range(rep):
@@ -133,6 +133,66 @@ def guardar_wav(x, ruta):
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
+DEF_X = {"plum": 320, "pompi": 640, "doti": 960}
+BASE_R = {"pompi": 120, "plum": 94, "doti": 108}
+BASE_Y = 452
+
+
+def foco_de(lineas):
+    txt = " ".join(lineas).lower()
+    pos = {n: txt.find(n) for n in DEF_X if n in txt}
+    return min(pos, key=pos.get) if pos else None
+
+
+def tramos_de(items):
+    """Un tramo por sección cantada: cuándo empieza, quién protagoniza y qué objeto toca."""
+    res = []
+    for k, it in enumerate(sorted(items, key=lambda i: i["voz"][0])):
+        res.append({"a": it["voz"][0] - 0.5, "foco": foco_de(it["lineas"]), "k": k, "nombre": it["nombre"]})
+    return res
+
+
+def tramo_en(tramos, t):
+    cur = None
+    for tr in tramos:
+        if t >= tr["a"]:
+            cur = tr
+    return cur
+
+
+def dibujar_personajes(c, t, boca, tr, spec, est, var):
+    nana = bool(spec.get("musica_suave"))
+    foco = tr["foco"] if tr else None
+    k = tr["k"] if tr else 0
+    if foco:
+        otros = [n for n in ("plum", "pompi", "doti") if n != foco]
+        meta = {otros[0]: (300, 0.88), foco: (640, 1.22), otros[1]: (985, 0.88)}
+    else:
+        meta = {n: (DEF_X[n], 1.0) for n in DEF_X}
+    for n, (tx, ke) in meta.items():
+        e = est[n]
+        e["x"] += (tx - e["x"]) * 0.14
+        e["r"] += (BASE_R[n] * ke - e["r"]) * 0.14
+    for n in sorted(est, key=lambda n: est[n]["r"]):
+        e = est[n]
+        r = e["r"]
+        fase = {"pompi": 0.0, "plum": 1.1, "doti": 2.2}[n]
+        if nana:
+            gesto = "mecer"
+        elif foco is None:
+            gesto = "baile"
+        elif n == foco:
+            gesto = "saludo" if k % 2 == 0 else "senalar"
+        else:
+            gesto = "aplauso"
+        mirada = (0, 0) if (foco is None or n == foco) else ((1 if est[foco]["x"] > e["x"] else -1), -.2)
+        animo = 1 if (tr and tr["nombre"] == "puente") else (2 if (foco and n == foco and k % 3 == 0) else 0)
+        parp = ((t + fase) % 3.4) < 0.14
+        cy = BASE_Y - r * (E.FORMA[n][1] * 0.97 + 0.14)
+        E.isla(c, e["x"], BASE_Y + 6, r * 2.5, t, fase)
+        E.personaje(c, n, e["x"], cy, r, t, boca * (0.8 if n != "pompi" else 1), fase, parp, gesto, mirada, animo)
+
+
 def main():
     global PARTES, ORDEN, TITULO
     import json
@@ -155,8 +215,13 @@ def main():
     total = prueba if prueba else dur
     nf = int(total * FPS)
 
-    fondo = E.fondo()
+    esc = spec.get("escenario", {})
+    var = esc.get("fondo", "noche" if spec.get("musica_suave") else "dia")
+    objetos = esc.get("objetos", [])
+    fondo = E.fondo(var)
     burb = E.Burbujas()
+    tramos = tramos_de(items)
+    est = {n: {"x": DEF_X[n], "r": BASE_R[n]} for n in DEF_X}
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{E.W}x{E.H}", "-r", str(FPS),
            "-i", "-", "-i", tmp, "-t", str(total), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", salida]
@@ -168,18 +233,21 @@ def main():
         c.set_source_surface(fondo, 0, 0)
         c.paint()
         E.chispas(c, t)
-        E.confeti(c, t)
+        E.confeti(c, t) if var != "noche" else None
         E.agua_atras(c, t)
         E.cascada(c, t)
         burb.dibujar(c, t)
+        E.clima(c, t, var)
         i = min(len(env) - 1, int(t * SR))
         boca = min(1.25, float(env[i]) / 0.09)
-        for nombre, x, y, r, fase in [("plum", 330, 385, 96, 1.1), ("pompi", 640, 372, 132, 0.0), ("doti", 950, 380, 112, 2.2)]:
-            parp = ((t + fase) % 3.4) < 0.14
-            E.personaje(c, nombre, x, y, r, t, boca * (0.8 if nombre != "pompi" else 1), fase, parp)
-        E.patito(c, 1080, 452, t, 0.3)
-        E.patito(c, 180, 462, t, 2.0)
+        tr = tramo_en(tramos, t)
+        dibujar_personajes(c, t, boca, tr, spec, est, var)
         E.agua_delante(c, t)
+        E.patito(c, 1095, 498, t, 0.3, esc=1.35, pico=min(1, boca) * .9, giro=-1)
+        if objetos and tr is not None:
+            pp = min(1, max(0, (t - tr["a"]) / 0.5))
+            pop = 1 - (1 - pp) ** 3 * (1 + .6 * (1 - pp))
+            E.objeto(c, objetos[tr["k"] % len(objetos)], 185, 497, 52, t, tr["k"] * .7, pop)
         # letra
         activa = None
         for l, it in lineas:

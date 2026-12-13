@@ -52,5 +52,14 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "patito",
+      "pelota",
+      "estrella"
+    ]
+  },
+  "miniatura_texto": "¡A RECOGER!"
 }

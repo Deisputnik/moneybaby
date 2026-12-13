@@ -51,5 +51,15 @@
     "privacidad": "public"
   },
   "letra_revisada": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "circulo",
+      "cuadrado",
+      "triangulo",
+      "estrella"
+    ]
+  },
+  "miniatura_texto": "¡LAS FORMAS!"
 }

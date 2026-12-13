@@ -53,5 +53,14 @@
   },
   "letra_revisada": true,
   "musica_suave": true,
-  "audio": "cancion"
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "noche",
+    "objetos": [
+      "luna",
+      "estrella",
+      "corazon"
+    ]
+  },
+  "miniatura_texto": "¡SHHH, SIESTA!"
 }

@@ -1,0 +1,36 @@
+name: Reiniciar episodios
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Episodios a rehacer desde el render, separados por comas (p. ej. ep10,ep11). Conserva la canción; borra el vídeo y su nota de calidad."
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: reiniciar
+  cancel-in-progress: false
+
+jobs:
+  reiniciar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Borrar vídeo y nota de calidad
+        run: |
+          git config user.name "moneybaby-bot"; git config user.email "bot@users.noreply.github.com"
+          for id in $(echo "${{ inputs.ids }}" | tr ',' ' '); do
+            gh release delete-asset cola "$id.mp4" -y || true
+            git rm -q --ignore-unmatch "episodios/$id/calidad.json" "cola/$id.json" "episodios/$id/estado.json"
+          done
+          git commit -q -m "Reiniciar: ${{ inputs.ids }} vuelven al render [skip ci]" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break || sleep 4; done
+      - name: Despertar al controlador
+        run: gh workflow run controlador.yml --repo "${{ github.repository }}" --ref main || true

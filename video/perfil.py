@@ -10,11 +10,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import escena as E
 
 
-def con_fondo(w, h):
+def con_fondo(w, h, var="dia"):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
     c = cairo.Context(s)
     c.scale(w / E.W, h / E.H)
-    c.set_source_surface(E.fondo(), 0, 0)
+    c.set_source_surface(E.fondo(var), 0, 0)
     c.paint()
     return s, c
 
@@ -65,12 +65,18 @@ def banner(ruta):
     s.write_to_png(ruta)
 
 
-def miniatura(ruta, titulo):
-    s, c = con_fondo(1280, 720)
-    E.confeti(c, 4.0)
+def miniatura(ruta, titulo, var="dia", objeto=None):
+    s, c = con_fondo(1280, 720, var)
+    if var != "noche":
+        E.confeti(c, 4.0)
     E.agua_atras(c, 0.4)
-    for nombre, x, y, r, f in [("plum", 200, 440, 120, 1.1), ("pompi", 640, 410, 190, 0.0), ("doti", 1070, 440, 140, 2.2)]:
-        E.personaje(c, nombre, x, y, r, 0.45, 1.0, f, False)
+    E.clima(c, 0.5, var)
+    for nombre, x, y, r, f, g in [("plum", 245, 478, 104, 1.1, "arriba"), ("pompi", 640, 478, 160, 0.0, "arriba"), ("doti", 1040, 478, 120, 2.2, "arriba")]:
+        E.isla(c, x, y + r * 1.02, r * 2.4, 0.5, f)
+        E.personaje(c, nombre, x, y, r, 0.45, 1.0, f, False, g, (0, 0), 0)
+    if objeto:
+        E.objeto(c, objeto, 1180, 600, 58, 0.5, 0.3)
+    E.patito(c, 75, 640, 0.5, 0.2, esc=1.2)
     E.texto_contorno(c, titulo, 640, 150, 118, (1, .93, .25), (.08, .3, .6), 20)
     s.write_to_png(ruta)
 

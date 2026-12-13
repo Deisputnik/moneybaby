@@ -50,6 +50,15 @@ jobs:
         run: |
           gh release view cola >/dev/null 2>&1 || gh release create cola --prerelease --title "cola" --notes "Vídeos pendientes de subir. Los borra el publicador."
           gh release upload cola "${{ inputs.id }}.mp4" --clobber
+      - name: Invalidar la nota de calidad del vídeo anterior
+        run: |
+          id="${{ inputs.id }}"
+          if [ -f "episodios/$id/calidad.json" ]; then
+            git config user.name "moneybaby-bot"; git config user.email "bot@users.noreply.github.com"
+            git rm -q "episodios/$id/calidad.json"
+            git commit -q -m "Render: $id rehecho, calidad pendiente [skip ci]" || true
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break || sleep 4; done
+          fi
 
   despertar:
     needs: render
