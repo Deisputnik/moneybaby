@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 8
     env:
       GH_TOKEN: ${{ github.token }}
-      HAY_ELEVEN: ${{ secrets.ELEVENLABS_API_KEY != '' }}
+      HAY_ELEVEN: ${{ (secrets.ELEVENL_API_KEY_2 != '' || secrets.ELEVENLABS_API_KEY != '') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -1,0 +1,67 @@
+{
+  "id": "ep27",
+  "tipo": "cancion",
+  "titulo_corto": "Manitas limpias, ¡frota y enjuaga!",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Frota, frota, frota las manitas,",
+      "con jabón y espuma bien limpitas.",
+      "Entre los dedos, por detrás también,",
+      "¡y luego enjuaga, qué bien, qué bien!"
+    ],
+    "estrofa1": [
+      "Abro el grifo, mojo las manos,",
+      "el jabón hace burbujas, ¡qué milagro!"
+    ],
+    "estrofa2": [
+      "Cuento hasta veinte y ya están listas,",
+      "con la toalla quedan bien secas."
+    ],
+    "puente": [
+      "Manitas limpias, manitas contentas,",
+      "¡a jugar con mis amigos sin ninguna cuenta!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Manitas limpias, ¡frota y enjuaga! | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti se lavan las manitas con mucha espuma! Una canción para aprender a lavarse las manos.\n\nLETRA\n\nFrota, frota, frota las manitas,\ncon jabón y espuma bien limpitas.\nEntre los dedos, por detrás también,\n¡y luego enjuaga, qué bien, qué bien!\n\nAbro el grifo, mojo las manos,\nel jabón hace burbujas, ¡qué milagro!\n\nCuento hasta veinte y ya están listas,\ncon la toalla quedan bien secas.\n\nManitas limpias, manitas contentas,\n¡a jugar con mis amigos sin ninguna cuenta!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "lavarse las manos",
+      "manos limpias",
+      "rutinas infantiles",
+      "canciones para niños",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "audio": "cancion",
+  "remake_de": "ep07",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "gota",
+      "estrella",
+      "corazon",
+      "patito"
+    ]
+  },
+  "miniatura_texto": "¡MANITAS LIMPIAS!"
+}

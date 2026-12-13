@@ -19,7 +19,7 @@ import estado
 
 RAIZ = estado.RAIZ
 INTERVALO_H = 6          # horas entre subidas programadas (≈4 al día; YouTube limita las subidas de un canal nuevo)
-MAX_EN_PRODUCCION = 3    # episodios a la vez entre voz y cola: no se gastan créditos de voz por delante de lo que se puede publicar
+MAX_EN_PRODUCCION = 20   # tope alto: hay créditos de sobra (clave 2, 121.000); la cuota de YouTube (5 subidas/día) es el límite real
 ESPERA_REINTENTO_MIN = 40
 MAX_LANZAMIENTOS = 3
 INTERVALO_SHORT_H = 8     # horas entre Shorts: la cuota de la API (≈6 subidas al día entre largos y Shorts) manda
