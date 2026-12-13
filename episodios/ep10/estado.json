@@ -1,9 +1,6 @@
 {
-  "fase": "render",
-  "desde": "2026-12-13T09:35:18Z",
-  "intentos": {
-    "render": 1
-  },
-  "nota": "lanzado render.yml (intento 1)",
-  "lanzado": "2026-12-13T09:35:20Z"
+  "fase": "cola",
+  "desde": "2026-12-13T09:37:17Z",
+  "intentos": {},
+  "nota": "calidad ≥ 90: programado en cola/"
 }
