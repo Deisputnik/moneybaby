@@ -110,6 +110,17 @@
    "modelo": "music_v1",
    "song_id": "6PEOeIoW57xXQIpORkPn",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep20",
+   "titulo": "La siesta de Plum",
+   "tipo": "nana",
+   "archivo": "ep20-musica.mp3",
+   "release": "voz",
+   "duracion_s": 89.1,
+   "modelo": "music_v1",
+   "song_id": "1dFhhDsZ5EgURT2WrB6F",
+   "fecha": "2026-12-13"
   }
  ]
 }
