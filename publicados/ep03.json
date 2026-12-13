@@ -16,8 +16,8 @@
     ],
     "privacidad": "public"
   },
-  "estado": "publicado",
-  "objetivo": "public",
+  "estado": "privado",
+  "objetivo": "private",
   "resultado": {
     "estado": "publicado",
     "video_id": "NiQAix4AOdc",
@@ -27,5 +27,6 @@
   },
   "publicado_utc": "2026-12-12T22:23:17Z",
   "hecho_publico_utc": "2026-12-13T07:50:00Z",
-  "hecho_publico_por": "Studio (a mano: el token no tiene alcance para cambiar visibilidad)"
+  "hecho_publico_por": "Studio (a mano: el token no tiene alcance para cambiar visibilidad)",
+  "privado_utc": "2026-12-13T18:02:50Z"
 }
