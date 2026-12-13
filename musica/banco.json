@@ -88,6 +88,17 @@
    "modelo": "music_v1",
    "song_id": "WI0ROVO7QsLrbzJS0eQG",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep18",
+   "titulo": "Un amigo nuevo en la bañera",
+   "tipo": "cancion",
+   "archivo": "ep18-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "vU02UZdkgVhR3eWYnEIn",
+   "fecha": "2026-12-13"
   }
  ]
 }
