@@ -1,7 +1,7 @@
 {
   "id": "ep14",
   "video": "ep14.mp4",
-  "programado_utc": "2026-12-13T11:39:13Z",
+  "programado_utc": "2026-12-13T17:39:47Z",
   "youtube": {
     "titulo": "Pompi y la Pandilla Burbuja | Círculo, cuadrado, triángulo | Canciones Infantiles",
     "descripcion": "Una canción para aprender las formas con la pandilla: círculo, cuadrado y triángulo.\n\nLETRA\n\nCírculo, círculo, redondo como el sol,\ncuadrado, cuadrado, con cuatro lados, ¡mira!\nTriángulo, triángulo, tres puntitas son,\n¡las formas nos rodean, qué bonita canción!\n\nPompi es un círculo, redondo y brillante,\nrueda por la bañera sin parar un instante.\n\nPlum encuentra un cuadrado, la esponja de baño,\ny Doti dibuja un triángulo en el vaho.\n\nRedondo, cuadrado, triángulo y más,\n¡buscamos las formas por todos lados!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
@@ -14,5 +14,6 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "ultimo_error": "límite diario de subidas de YouTube; aplazado 6 h"
 }
