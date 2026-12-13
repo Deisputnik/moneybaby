@@ -33,6 +33,17 @@
    "modelo": "music_v1",
    "song_id": "A2jAmh7Gazv2UF45yj0K",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep13",
+   "titulo": "Por favor y gracias, palabras mágicas",
+   "tipo": "cancion",
+   "archivo": "ep13-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "STmhAKXzDmhJzQrzxf0b",
+   "fecha": "2026-12-13"
   }
  ]
 }
