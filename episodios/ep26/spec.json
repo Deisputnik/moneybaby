@@ -1,0 +1,67 @@
+{
+  "id": "ep26",
+  "tipo": "cancion",
+  "titulo_corto": "Diez burbujas, uno a uno",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Una burbuja, dos burbujas, tres,",
+      "cuatro, cinco, ¡mira cómo van!",
+      "Seis, siete, ocho, nueve y diez,",
+      "¡diez burbujas para contar otra vez!"
+    ],
+    "estrofa1": [
+      "Una por una suben al cielo,",
+      "pop, pop, pop, ¡qué divertido es el juego!"
+    ],
+    "estrofa2": [
+      "Cuento con los dedos, cuento con los pies,",
+      "y cuando termino empiezo otra vez."
+    ],
+    "puente": [
+      "Diez, nueve, ocho, siete, seis, cinco, cuatro,",
+      "tres, dos, uno, ¡y un aplauso para todos!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Diez burbujas, uno a uno | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti cuentan las burbujas del uno al diez! Una canción para aprender los números.\n\nLETRA\n\nUna burbuja, dos burbujas, tres,\ncuatro, cinco, ¡mira cómo van!\nSeis, siete, ocho, nueve y diez,\n¡diez burbujas para contar otra vez!\n\nUna por una suben al cielo,\npop, pop, pop, ¡qué divertido es el juego!\n\nCuento con los dedos, cuento con los pies,\ny cuando termino empiezo otra vez.\n\nDiez, nueve, ocho, siete, seis, cinco, cuatro,\ntres, dos, uno, ¡y un aplauso para todos!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "números",
+      "contar del 1 al 10",
+      "canción de los números",
+      "canciones para niños",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "pelota",
+      "estrella",
+      "gota",
+      "corazon"
+    ]
+  },
+  "miniatura_texto": "¡DIEZ BURBUJAS!",
+  "remake_de": "ep06"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ep25",
+  "tipo": "cancion",
+  "titulo_corto": "Los colores de la pandilla",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Rojo, amarillo, azul y verde,",
+      "el arcoíris en el cielo se ve,",
+      "naranja, morado, ¡cuántos colores!",
+      "pintamos el mundo con mil resplandores."
+    ],
+    "estrofa1": [
+      "Pompi es azul como el agua del mar,",
+      "Doti amarillo, ¡qué bien va a brillar!"
+    ],
+    "estrofa2": [
+      "Plum es morada como una violeta,",
+      "y juntos pintamos con la misma paleta."
+    ],
+    "puente": [
+      "Un color, dos colores, tres colores más,",
+      "¡el arcoíris se enciende y nos pone a bailar!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Los colores de la pandilla | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti pintan el arcoíris con todos los colores! Una canción para aprender los colores cantando.\n\nLETRA\n\nRojo, amarillo, azul y verde,\nel arcoíris en el cielo se ve,\nnaranja, morado, ¡cuántos colores!\npintamos el mundo con mil resplandores.\n\nPompi es azul como el agua del mar,\nDoti amarillo, ¡qué bien va a brillar!\n\nPlum es morada como una violeta,\ny juntos pintamos con la misma paleta.\n\nUn color, dos colores, tres colores más,\n¡el arcoíris se enciende y nos pone a bailar!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "colores",
+      "canción de los colores",
+      "aprender los colores",
+      "canciones para niños",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "sol",
+    "objetos": [
+      "manzana",
+      "naranja",
+      "pera",
+      "uvas"
+    ]
+  },
+  "miniatura_texto": "¡COLORES!",
+  "remake_de": "ep05"
+}

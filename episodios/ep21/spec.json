@@ -1,0 +1,67 @@
+{
+  "id": "ep21",
+  "tipo": "cancion",
+  "titulo_corto": "Burbuja, burbuja, a la bañera",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Burbuja, burbuja, sube y baja,",
+      "la espuma me hace cosquillas en la espalda.",
+      "Uno, dos, tres, ¡plin, plon!",
+      "¡Qué rico es el baño con mi pandilla de burbujas!"
+    ],
+    "estrofa1": [
+      "Las manitas van primero, ¡frota, frota, frota!",
+      "Los piecitos van después, ¡chapotea, chapotea!"
+    ],
+    "estrofa2": [
+      "La cabeza con cuidado, que no entre en los ojitos,",
+      "y el agua de la cascada nos hace cosquillitas."
+    ],
+    "puente": [
+      "Pompi se ríe, Plum se ríe, Doti se ríe también,",
+      "¡y las burbujas bailan de aquí para allá!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Burbuja, burbuja, a la bañera | Canciones Infantiles",
+    "descripcion": "¡Hora del baño con Pompi, Plum y Doti! Una canción para cantar y bailar con las burbujas.\n\nLETRA\n\nBurbuja, burbuja, sube y baja,\nla espuma me hace cosquillas en la espalda.\nUno, dos, tres, ¡plin, plon!\n¡Qué rico es el baño con mi pandilla de burbujas!\n\nLas manitas van primero, ¡frota, frota, frota!\nLos piecitos van después, ¡chapotea, chapotea!\n\nLa cabeza con cuidado, que no entre en los ojitos,\ny el agua de la cascada nos hace cosquillitas.\n\nPompi se ríe, Plum se ríe, Doti se ríe también,\n¡y las burbujas bailan de aquí para allá!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "hora del baño",
+      "canciones para niños",
+      "burbujas",
+      "música infantil en español",
+      "baño bebés",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "gota",
+      "barco",
+      "patito",
+      "pez"
+    ]
+  },
+  "miniatura_texto": "¡A BAÑARSE!",
+  "remake_de": "ep01"
+}

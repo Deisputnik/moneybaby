@@ -1,0 +1,68 @@
+{
+  "id": "ep24",
+  "tipo": "cancion",
+  "titulo_corto": "Duerme, burbujita (nana)",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[softly, singing a gentle sweet lullaby]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Duerme, duerme, burbujita, que la luna ya salió,",
+      "las estrellas te cantan bajito y con amor.",
+      "Cierra los ojitos, que ya es hora de soñar,",
+      "mañana nos espera un día para jugar."
+    ],
+    "estrofa1": [
+      "Pompi bosteza, Plum bosteza, Doti bosteza también,",
+      "y el agua de la bañera se mece de aquí a allá."
+    ],
+    "estrofa2": [
+      "Una manta suavecita, un abrazo de algodón,",
+      "y un besito de buenas noches que llega al corazón."
+    ],
+    "puente": [
+      "Shhh, shhh, silencio, que ya se duermen los tres,",
+      "hasta mañana, burbujas, ¡hasta mañana otra vez!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Duerme, burbujita | Nana y Canciones Infantiles",
+    "descripcion": "Una nana suave para dormir con Pompi, Plum y Doti.\n\nLETRA\n\nDuerme, duerme, burbujita, que la luna ya salió,\nlas estrellas te cantan bajito y con amor.\nCierra los ojitos, que ya es hora de soñar,\nmañana nos espera un día para jugar.\n\nPompi bosteza, Plum bosteza, Doti bosteza también,\ny el agua de la bañera se mece de aquí a allá.\n\nUna manta suavecita, un abrazo de algodón,\ny un besito de buenas noches que llega al corazón.\n\nShhh, shhh, silencio, que ya se duermen los tres,\nhasta mañana, burbujas, ¡hasta mañana otra vez!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "nana",
+      "canciones de cuna",
+      "canciones para dormir",
+      "canciones infantiles",
+      "música para dormir bebés",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "musica_suave": true,
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "noche",
+    "objetos": [
+      "luna",
+      "estrella",
+      "nube",
+      "corazon"
+    ]
+  },
+  "miniatura_texto": "DUERME, BURBUJITA",
+  "remake_de": "ep04"
+}

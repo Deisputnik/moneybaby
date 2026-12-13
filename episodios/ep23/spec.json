@@ -1,0 +1,67 @@
+{
+  "id": "ep23",
+  "tipo": "cancion",
+  "titulo_corto": "Compartir es divertido",
+  "pasadas": 2,
+  "voz": {
+    "voice_id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela",
+    "model_id": "eleven_v3",
+    "estilo": "[cheerful, singing in a sweet playful nursery-rhyme melody]"
+  },
+  "orden": [
+    "estribillo",
+    "estrofa1",
+    "estrofa2",
+    "estribillo",
+    "puente",
+    "estribillo"
+  ],
+  "partes": {
+    "estribillo": [
+      "Uno para ti y otro para mí,",
+      "compartiendo somos más felices así.",
+      "Pompi da, Plum da, Doti da también,",
+      "¡y todos juntos jugamos muy bien!"
+    ],
+    "estrofa1": [
+      "Un patito amarillo, ¿quién lo quiere abrazar?",
+      "Lo pasamos de mano en mano sin dejar de jugar."
+    ],
+    "estrofa2": [
+      "Si me toca esperar, canto un ratito,",
+      "y pronto llega mi turno, ¡qué bonito!"
+    ],
+    "puente": [
+      "Compartir es sumar, compartir es cantar,",
+      "dos amigos, tres amigos, ¡todos a bailar!"
+    ]
+  },
+  "youtube": {
+    "titulo": "Pompi y la Pandilla Burbuja | Compartir es divertido | Canciones Infantiles",
+    "descripcion": "¡Pompi, Plum y Doti aprenden que compartir es más divertido! Una canción para cantar y bailar.\n\nLETRA\n\nUno para ti y otro para mí,\ncompartiendo somos más felices así.\nPompi da, Plum da, Doti da también,\n¡y todos juntos jugamos muy bien!\n\nUn patito amarillo, ¿quién lo quiere abrazar?\nLo pasamos de mano en mano sin dejar de jugar.\n\nSi me toca esperar, canto un ratito,\ny pronto llega mi turno, ¡qué bonito!\n\nCompartir es sumar, compartir es cantar,\ndos amigos, tres amigos, ¡todos a bailar!\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "compartir",
+      "canción de compartir",
+      "canciones para niños",
+      "valores para niños",
+      "música infantil en español",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  },
+  "letra_revisada": true,
+  "audio": "cancion",
+  "escenario": {
+    "fondo": "dia",
+    "objetos": [
+      "pelota",
+      "corazon",
+      "patito",
+      "estrella"
+    ]
+  },
+  "miniatura_texto": "¡A COMPARTIR!",
+  "remake_de": "ep03"
+}
