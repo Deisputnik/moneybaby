@@ -1,9 +1,9 @@
 {
-  "fase": "voz",
-  "desde": "2026-12-13T08:27:59Z",
+  "fase": "render",
+  "desde": "2026-12-13T11:33:29Z",
   "intentos": {
-    "voz": 1
+    "render": 1
   },
-  "nota": "lanzado voces.yml (intento 1)",
-  "lanzado": "2026-12-13T11:31:41Z"
+  "nota": "lanzado render.yml (intento 1)",
+  "lanzado": "2026-12-13T11:33:30Z"
 }
