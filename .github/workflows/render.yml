@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: render
+  group: render-${{ inputs.id }}
   cancel-in-progress: false
 
 jobs:
