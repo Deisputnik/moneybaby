@@ -169,6 +169,18 @@
    "song_id": "ZvmeoKAx16Tz90MdEC28",
    "reutiliza": "",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep25",
+   "titulo": "Los colores de la pandilla",
+   "tipo": "cancion",
+   "archivo": "ep25-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "66z1fAdwzT0wBl3iKm60",
+   "reutiliza": "",
+   "fecha": "2026-12-13"
   }
  ]
 }
