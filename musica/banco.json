@@ -99,6 +99,17 @@
    "modelo": "music_v1",
    "song_id": "vU02UZdkgVhR3eWYnEIn",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep19",
+   "titulo": "Vamos de paseo en la barca",
+   "tipo": "cancion",
+   "archivo": "ep19-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "6PEOeIoW57xXQIpORkPn",
+   "fecha": "2026-12-13"
   }
  ]
 }
