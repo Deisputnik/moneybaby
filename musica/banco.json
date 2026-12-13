@@ -44,6 +44,17 @@
    "modelo": "music_v1",
    "song_id": "STmhAKXzDmhJzQrzxf0b",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep14",
+   "titulo": "Círculo, cuadrado, triángulo",
+   "tipo": "cancion",
+   "archivo": "ep14-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "upbhyL6UNAamvmcEd3si",
+   "fecha": "2026-12-13"
   }
  ]
 }
