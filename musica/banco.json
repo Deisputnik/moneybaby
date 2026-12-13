@@ -133,6 +133,18 @@
    "song_id": "7l9U1F4HiOjBwVt58NJ2",
    "reutiliza": "",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep22",
+   "titulo": "Arriba y abajo, a cepillarse los dientes",
+   "tipo": "cancion",
+   "archivo": "ep22-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "4zHjfx5HtrpBek56wRcI",
+   "reutiliza": "",
+   "fecha": "2026-12-13"
   }
  ]
 }
