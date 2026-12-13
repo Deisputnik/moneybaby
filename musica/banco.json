@@ -181,6 +181,18 @@
    "song_id": "66z1fAdwzT0wBl3iKm60",
    "reutiliza": "",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep26",
+   "titulo": "Diez burbujas, uno a uno",
+   "tipo": "cancion",
+   "archivo": "ep26-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "Sv2nMRbI4TQy5xBsOcPF",
+   "reutiliza": "",
+   "fecha": "2026-12-13"
   }
  ]
 }
