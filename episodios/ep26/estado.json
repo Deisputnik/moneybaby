@@ -1,6 +1,9 @@
 {
   "fase": "voz",
   "desde": "2026-12-13T17:13:41Z",
-  "intentos": {},
-  "nota": "en espera: ya hay episodios en producción (se empieza cuando salga alguno)"
+  "intentos": {
+    "voz": 1
+  },
+  "nota": "lanzado voces.yml (intento 1)",
+  "lanzado": "2026-12-13T22:19:44Z"
 }
