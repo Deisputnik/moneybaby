@@ -1,5 +1,5 @@
-# Estado de Moneybaby 🟡
-Actualizado 2026-12-13T07:42:50Z
+# Estado de Moneybaby 🟢
+Actualizado 2026-12-13T08:19:09Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -7,9 +7,9 @@ Actualizado 2026-12-13T07:42:50Z
 | ep02 | cancion | publicado |  |
 | ep03 | cancion | publicado |  |
 | ep04 | cancion | publicado |  |
-| ep05 | cancion | voz | lanzado voces.yml (intento 2) |
-| ep06 | cancion | voz | lanzado voces.yml (intento 2) |
-| ep07 | cancion | voz | lanzado voces.yml (intento 2) |
-| ep08 | cancion | voz | lanzado voces.yml (intento 2) |
-| ep09 | cancion | voz | lanzado voces.yml (intento 2) |
-| ep10 | cancion | voz | lanzado voces.yml (intento 2) |
+| ep05 | cancion | publicado |  |
+| ep06 | cancion | publicado |  |
+| ep07 | cancion | publicado |  |
+| ep08 | cancion | publicado |  |
+| ep09 | cancion | publicado |  |
+| ep10 | cancion | cola |  |

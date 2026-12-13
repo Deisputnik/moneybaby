@@ -1,9 +1,6 @@
 {
-  "fase": "voz",
-  "desde": "2026-12-12T22:32:23Z",
-  "intentos": {
-    "voz": 2
-  },
-  "nota": "lanzado voces.yml (intento 2)",
-  "lanzado": "2026-12-13T07:42:50Z"
+  "fase": "cola",
+  "desde": "2026-12-13T08:19:08Z",
+  "intentos": {},
+  "nota": ""
 }
