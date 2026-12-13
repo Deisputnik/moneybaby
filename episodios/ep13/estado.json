@@ -1,9 +1,6 @@
 {
-  "fase": "calidad",
-  "desde": "2026-12-13T11:35:57Z",
-  "intentos": {
-    "calidad": 1
-  },
-  "nota": "lanzado calidad.yml (intento 1)",
-  "lanzado": "2026-12-13T11:35:59Z"
+  "fase": "parado",
+  "desde": "2026-12-13T11:36:42Z",
+  "intentos": {},
+  "nota": "calidad < 90: dura 73s y el mínimo de «cancion» es 120s"
 }
