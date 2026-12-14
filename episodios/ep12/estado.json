@@ -1,8 +1,6 @@
 {
-  "fase": "cola",
-  "desde": "2026-12-13T11:49:08Z",
+  "fase": "publicado",
+  "desde": "2026-12-14T19:30:07Z",
   "intentos": {},
-  "nota": "calidad ≥ 90: programado en cola/",
-  "short_intentos": 1,
-  "short_lanzado": "2026-12-13T12:18:21Z"
+  "nota": ""
 }
