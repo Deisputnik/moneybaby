@@ -70,18 +70,31 @@ def fase_de(ident, spec, voz, cola):
     return "voz"
 
 
-def programar(ident, spec):
-    """Escribe cola/<id>.json con la hora de subida: ahora, o 4 h después de la última programada si aún no ha pasado."""
-    D = estado.datetime
-    hora = estado.ahora()
-    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")) + glob.glob(os.path.join(RAIZ, "publicados", "*.json")):
-        if ruta.endswith("-short.json"):
-            continue
+HORAS_HUECO = (10, 12, 14, 16, 18)   # UTC, minuto :10 → 5 subidas por día de cuota (10.000 unidades / 1.600 por subida; el día de cuota empieza a las 08:00 UTC)
+
+
+def siguiente_hueco():
+    """Primer hueco libre posterior a todo lo ya programado (largos y Shorts comparten cuota: 5 subidas al día)."""
+    DT = estado.datetime
+    ultimo = estado.ahora()
+    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")):
         try:
-            d = D.datetime.fromisoformat(json.load(open(ruta, encoding="utf-8"))["programado_utc"].replace("Z", "+00:00"))
-            hora = max(hora, d + D.timedelta(hours=INTERVALO_H))
+            ultimo = max(ultimo, DT.datetime.fromisoformat(json.load(open(ruta, encoding="utf-8"))["programado_utc"].replace("Z", "+00:00")))
         except Exception:  # noqa: BLE001
             pass
+    dia = ultimo.replace(hour=0, minute=0, second=0, microsecond=0)
+    for _ in range(3):
+        for h in HORAS_HUECO:
+            t = dia + DT.timedelta(hours=h, minutes=10)
+            if t > ultimo:
+                return t
+        dia += DT.timedelta(days=1)
+    return ultimo + DT.timedelta(hours=4)
+
+
+def programar(ident, spec):
+    """Escribe cola/<id>.json con la hora de subida: el siguiente hueco libre del día (5 subidas por día de cuota)."""
+    hora = siguiente_hueco()
     item = {"id": ident, "video": f"{ident}.mp4", "programado_utc": estado.iso(hora), "youtube": spec["youtube"]}
     with open(os.path.join(RAIZ, "cola", f"{ident}.json"), "w", encoding="utf-8") as f:
         json.dump(item, f, ensure_ascii=False, indent=2)
@@ -90,15 +103,8 @@ def programar(ident, spec):
 
 
 def programar_short(ident, spec):
-    """Escribe cola/<id>-short.json: un Short vertical del episodio, a ≥ 8 h del anterior Short."""
-    D = estado.datetime
-    hora = estado.ahora()
-    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*-short.json")) + glob.glob(os.path.join(RAIZ, "publicados", "*-short.json")):
-        try:
-            d = D.datetime.fromisoformat(json.load(open(ruta, encoding="utf-8"))["programado_utc"].replace("Z", "+00:00"))
-            hora = max(hora, d + D.timedelta(hours=INTERVALO_SHORT_H))
-        except Exception:  # noqa: BLE001
-            pass
+    """Escribe cola/<id>-short.json: un Short vertical del episodio, en el siguiente hueco libre."""
+    hora = siguiente_hueco()
     yt = spec["youtube"]
     corto = spec.get("titulo_corto", "Canción")
     estribillo = [l for l in spec["partes"].get("estribillo", [])][:4]
