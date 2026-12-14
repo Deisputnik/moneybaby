@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "A recoger los juguetes | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-14T12:29:58Z"
+  "publicado_utc": "2026-12-14T12:29:58Z",
+  "hecho_publico_utc": "2026-12-14T14:29:41Z"
 }
