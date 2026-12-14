@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "Pj2Zl-HyEnA",
+    "enlace": "https://youtube.com/watch?v=Pj2Zl-HyEnA",
+    "titulo": "Patitos de goma, ¡cuac, cuac, cuac! | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-14T16:30:05Z"
 }
