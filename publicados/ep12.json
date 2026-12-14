@@ -14,5 +14,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "EQME6MEi7XA",
+    "enlace": "https://youtube.com/watch?v=EQME6MEi7XA",
+    "titulo": "Pompi y la Pandilla Burbuja | A comer fruta, ¡qué rica! | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-14T18:30:03Z"
 }
