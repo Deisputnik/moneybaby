@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "iKAAmQgmbjE",
+    "enlace": "https://youtube.com/watch?v=iKAAmQgmbjE",
+    "titulo": "A comer fruta, ¡qué rica! | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-15T10:30:12Z"
 }
