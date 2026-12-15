@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "SsGUpZmDQQA",
+    "enlace": "https://youtube.com/watch?v=SsGUpZmDQQA",
+    "titulo": "Por favor y gracias, palabras mágicas | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-15T14:27:11Z"
 }
