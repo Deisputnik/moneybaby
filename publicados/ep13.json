@@ -15,7 +15,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -24,5 +24,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Por favor y gracias, palabras mágicas | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-15T12:30:08Z"
+  "publicado_utc": "2026-12-15T12:30:08Z",
+  "hecho_publico_utc": "2026-12-15T14:26:24Z"
 }
