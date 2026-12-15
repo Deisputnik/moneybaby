@@ -14,5 +14,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "kV7rbeBfic8",
+    "enlace": "https://youtube.com/watch?v=kV7rbeBfic8",
+    "titulo": "Pompi y la Pandilla Burbuja | Círculo, cuadrado, triángulo | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-15T16:30:07Z"
 }
