@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "lEKmHCK5PMA",
+    "enlace": "https://youtube.com/watch?v=lEKmHCK5PMA",
+    "titulo": "Círculo, cuadrado, triángulo | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-15T18:30:02Z"
 }
