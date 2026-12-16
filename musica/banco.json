@@ -193,6 +193,18 @@
    "song_id": "Sv2nMRbI4TQy5xBsOcPF",
    "reutiliza": "",
    "fecha": "2026-12-13"
+  },
+  {
+   "episodio": "ep27",
+   "titulo": "Manitas limpias, ¡frota y enjuaga!",
+   "tipo": "cancion",
+   "archivo": "ep27-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "llKkbTYV75SLUcNqyAWJ",
+   "reutiliza": "",
+   "fecha": "2026-12-16"
   }
  ]
 }
