@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Hoy llueve, hoy hace sol | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-16T12:30:07Z"
+  "publicado_utc": "2026-12-16T12:30:07Z",
+  "hecho_publico_utc": "2026-12-16T14:29:50Z"
 }
