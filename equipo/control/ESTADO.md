@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-16T10:29:50Z
+Actualizado 2026-12-16T10:30:01Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
