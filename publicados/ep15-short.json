@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "pPDIrMhgSpU",
+    "enlace": "https://youtube.com/watch?v=pPDIrMhgSpU",
+    "titulo": "Hoy llueve, hoy hace sol | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-16T12:30:07Z"
 }
