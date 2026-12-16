@@ -15,7 +15,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -24,5 +24,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Hoy llueve, hoy hace sol | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-16T10:30:03Z"
+  "publicado_utc": "2026-12-16T10:30:03Z",
+  "hecho_publico_utc": "2026-12-16T12:29:55Z"
 }
