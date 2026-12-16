@@ -205,6 +205,18 @@
    "song_id": "llKkbTYV75SLUcNqyAWJ",
    "reutiliza": "",
    "fecha": "2026-12-16"
+  },
+  {
+   "episodio": "ep28",
+   "titulo": "Buenos días, burbujas",
+   "tipo": "cancion",
+   "archivo": "ep28-musica.mp3",
+   "release": "voz",
+   "duracion_s": 72.8,
+   "modelo": "music_v1",
+   "song_id": "VqlvOYiFR8lCPy2xnxyF",
+   "reutiliza": "",
+   "fecha": "2026-12-16"
   }
  ]
 }
