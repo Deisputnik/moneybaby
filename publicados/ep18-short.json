@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Un amigo nuevo en la bañera | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-17T14:30:03Z"
+  "publicado_utc": "2026-12-17T14:30:03Z",
+  "hecho_publico_utc": "2026-12-17T16:29:46Z"
 }
