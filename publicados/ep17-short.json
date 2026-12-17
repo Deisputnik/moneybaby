@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Mueve, mueve el cuerpo | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-17T10:30:02Z"
+  "publicado_utc": "2026-12-17T10:30:02Z",
+  "hecho_publico_utc": "2026-12-17T12:29:44Z"
 }
