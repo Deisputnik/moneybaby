@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "uH49nLmJCPo",
+    "enlace": "https://youtube.com/watch?v=uH49nLmJCPo",
+    "titulo": "Un amigo nuevo en la bañera | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-17T14:30:03Z"
 }
