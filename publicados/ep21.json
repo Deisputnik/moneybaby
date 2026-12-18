@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "Ql50LKVUwQI",
+    "enlace": "https://youtube.com/watch?v=Ql50LKVUwQI",
+    "titulo": "Pompi y la Pandilla Burbuja | Burbuja, burbuja, a la bañera | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-18T12:30:12Z"
 }
