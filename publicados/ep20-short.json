@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "La siesta de Plum | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-18T14:16:22Z"
+  "publicado_utc": "2026-12-18T14:16:22Z",
+  "hecho_publico_utc": "2026-12-18T15:30:04Z"
 }

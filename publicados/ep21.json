@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Burbuja, burbuja, a la bañera | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-18T12:30:12Z"
+  "publicado_utc": "2026-12-18T12:30:12Z",
+  "hecho_publico_utc": "2026-12-18T15:30:03Z"
 }
