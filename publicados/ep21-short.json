@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Burbuja, burbuja, a la bañera | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-18T18:30:25Z"
+  "publicado_utc": "2026-12-18T18:30:25Z",
+  "hecho_publico_utc": "2026-12-18T20:29:44Z"
 }
