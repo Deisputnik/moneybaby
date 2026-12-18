@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "OqQgEtPcMLk",
+    "enlace": "https://youtube.com/watch?v=OqQgEtPcMLk",
+    "titulo": "Burbuja, burbuja, a la bañera | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-18T18:30:25Z"
 }
