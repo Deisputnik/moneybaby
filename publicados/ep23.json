@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "gC_uaZacpc8",
+    "enlace": "https://youtube.com/watch?v=gC_uaZacpc8",
+    "titulo": "Pompi y la Pandilla Burbuja | Compartir es divertido | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-18T16:18:28Z"
 }
