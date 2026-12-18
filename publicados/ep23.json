@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Compartir es divertido | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-18T16:18:28Z"
+  "publicado_utc": "2026-12-18T16:18:28Z",
+  "hecho_publico_utc": "2026-12-18T17:29:58Z"
 }
