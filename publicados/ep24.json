@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "1z8mgrJVxf8",
+    "enlace": "https://youtube.com/watch?v=1z8mgrJVxf8",
+    "titulo": "Pompi y la Pandilla Burbuja | Duerme, burbujita | Nana y Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-19T14:30:11Z"
 }
