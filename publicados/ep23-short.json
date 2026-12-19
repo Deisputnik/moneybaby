@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "E3nKAaXCJkw",
+    "enlace": "https://youtube.com/watch?v=E3nKAaXCJkw",
+    "titulo": "Compartir es divertido | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-19T17:29:56Z"
 }
