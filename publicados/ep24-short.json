@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Duerme, burbujita (nana) | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-19T20:30:39Z"
+  "publicado_utc": "2026-12-19T20:30:39Z",
+  "hecho_publico_utc": "2026-12-19T22:29:59Z"
 }
