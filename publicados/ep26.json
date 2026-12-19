@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "7oufQJdEG9k",
+    "enlace": "https://youtube.com/watch?v=7oufQJdEG9k",
+    "titulo": "Pompi y la Pandilla Burbuja | Diez burbujas, uno a uno | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-19T18:10:57Z"
 }
