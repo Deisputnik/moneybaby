@@ -70,7 +70,7 @@ def fase_de(ident, spec, voz, cola):
     return "voz"
 
 
-HORAS_HUECO = (10, 12, 14, 16, 18)   # UTC, minuto :10 → 5 subidas por día de cuota (10.000 unidades / 1.600 por subida; el día de cuota empieza a las 08:00 UTC)
+HORAS_HUECO = (14, 15, 17, 18, 20)   # UTC (15-16-18-19-21 h en Madrid, 8-9-11-12-14 h en México; público: madres de España, México y EE. UU., 19/12/2026), minuto :10 → 5 subidas por día de cuota (10.000 unidades / 1.600 por subida; el día de cuota empieza a las 08:00 UTC)
 
 
 def siguiente_hueco():
