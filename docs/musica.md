@@ -23,3 +23,9 @@ Generada con ElevenLabs Music con **plan de pago** (Starter o superior): licenci
 - `music_v1` queda retirado el 31/01/2027: migrar a `music_v2_5` (los modelos nuevos no aceptan aún el formato `composition_plan` de este agente; probar con `prompt` + letra).
 - La generación del flujo usa la API desde GitHub Actions para no depender de ninguna sesión.
 - La regla 5 de `CLAUDE.md` dice «solo herramientas gratuitas salvo la voz (ElevenLabs)»: la música sale del mismo plan de ElevenLabs. Pendiente de que el dueño confirme esa ampliación.
+
+## Gasto mínimo en ElevenLabs (orden del dueño, 19/12/2026)
+- El controlador **no lanza `voces.yml`** salvo que el spec lleve `"musica_de": "epNN"` (reutiliza una canción ya hecha, 0 créditos) o `"gasto_eleven": true` (autorización expresa).
+- Para sacar un vídeo nuevo sin gastar: copiar el spec de un episodio con canción, cambiar `fondo`, `objetos`, título y miniatura, y poner `musica_de` con el episodio de origen. Solo cuesta el render.
+- Los Shorts salen de canciones ya hechas (`shorts.yml`) y tampoco gastan créditos. El renderizado y la subida tampoco.
+- Antes de pedir una canción nueva, mirar `musica/banco.json`: si hay una del mismo tema, se reutiliza.

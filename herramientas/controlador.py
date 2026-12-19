@@ -25,6 +25,12 @@ MAX_LANZAMIENTOS = 3
 INTERVALO_SHORT_H = 8     # horas entre Shorts: la cuota de la API (≈6 subidas al día entre largos y Shorts) manda
 
 
+def puede_gastar_eleven(spec):
+    """Orden del dueño (19/12/2026): gastar lo mínimo en ElevenLabs. Solo se lanza voces.yml si el episodio reutiliza una
+    canción ya hecha («musica_de», cuesta 0 créditos) o si el spec autoriza el gasto de forma explícita («gasto_eleven»: true)."""
+    return bool(spec.get("musica_de")) or spec.get("gasto_eleven") is True
+
+
 def gh(*args):
     r = subprocess.run(["gh", *args], capture_output=True, text=True)
     return r.returncode, r.stdout.strip(), r.stderr.strip()
@@ -190,6 +196,8 @@ def main():
             flujo = {"voz": "voces.yml", "render": "render.yml", "calidad": "calidad.yml"}[fase]
             if fase == "voz" and not hay_eleven:
                 nota = "esperando la voz (sin ELEVENLABS_API_KEY: se genera en sesión con el conector)"
+            elif fase == "voz" and not puede_gastar_eleven(spec):
+                nota = "en espera: sin gasto autorizado en ElevenLabs (usar «musica_de» para reutilizar una canción, o «gasto_eleven»: true)"
             elif fase == "voz" and n == 0 and (en_produccion >= MAX_EN_PRODUCCION or voz_en_curso):
                 nota = "en espera: ya hay episodios en producción (se empieza cuando salga alguno)"
             elif n >= MAX_LANZAMIENTOS:
