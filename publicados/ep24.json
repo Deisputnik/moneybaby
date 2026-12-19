@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Duerme, burbujita | Nana y Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-19T14:30:11Z"
+  "publicado_utc": "2026-12-19T14:30:11Z",
+  "hecho_publico_utc": "2026-12-19T16:30:08Z"
 }
