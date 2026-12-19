@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Compartir es divertido | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-19T17:29:56Z"
+  "publicado_utc": "2026-12-19T17:29:56Z",
+  "hecho_publico_utc": "2026-12-19T18:48:43Z"
 }
