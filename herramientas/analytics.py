@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Lee YouTube Analytics (solo lectura, sin datos monetarios) y guarda un resumen en analiticas/ultimo.json."""
-import datetime, glob, json, sys, urllib.parse
+import datetime, glob, json, os, sys, urllib.parse
 sys.path.insert(0, "herramientas")
 import youtube
 
@@ -37,5 +37,6 @@ try:
 except Exception as e:
     salida["ok"] = False
     salida["error"] = str(e)[:600]
+os.makedirs("analiticas", exist_ok=True)
 json.dump(salida, open("analiticas/ultimo.json", "w"), ensure_ascii=False, indent=1)
 print("ok" if salida["ok"] else "ERROR: " + salida["error"])
