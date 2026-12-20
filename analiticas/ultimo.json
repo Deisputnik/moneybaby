@@ -1,6 +1,970 @@
 {
  "generado": "2026-12-20",
  "desde": "2026-08-22",
- "ok": false,
- "error": "YouTube HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+ "canal": {
+  "canal_id": "UCdYG6oQWvX4A1yYvnUlRQjw",
+  "titulo": "Moneybaby",
+  "handle": "@moneybabykids",
+  "suscriptores": "4"
+ },
+ "total": [
+  {
+   "views": 159,
+   "estimatedMinutesWatched": 73,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 19.92,
+   "likes": 7,
+   "comments": 0,
+   "subscribersGained": 4,
+   "subscribersLost": 0
+  }
+ ],
+ "por_dia": [
+  {
+   "day": "2026-08-22",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-23",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-24",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-25",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-26",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-27",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-28",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-29",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-30",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-08-31",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-01",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-02",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-03",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-04",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-05",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-06",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-07",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-08",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-09",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-10",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-11",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-12",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-13",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-14",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-15",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-16",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-17",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-18",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-19",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-20",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-21",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-22",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-23",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-24",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-25",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-26",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-27",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-28",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-29",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-09-30",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-01",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-02",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-03",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-04",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-05",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-06",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-07",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-08",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-09",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-10",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-11",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-12",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-13",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-14",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-15",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-16",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-17",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-18",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-19",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-20",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-21",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-22",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-23",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-24",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-25",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-26",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-27",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-28",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-29",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-30",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-10-31",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-01",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-02",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-03",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-04",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-05",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-06",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-07",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-08",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-09",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-10",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-11",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-12",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-13",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-14",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-15",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-16",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-17",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-18",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-19",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-20",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-21",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-22",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-23",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-24",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-25",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-26",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-27",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-28",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-29",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-11-30",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-01",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-02",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-03",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-04",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-05",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-06",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-07",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-08",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-09",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-10",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-11",
+   "views": 0,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-12",
+   "views": 4,
+   "estimatedMinutesWatched": 1,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-13",
+   "views": 41,
+   "estimatedMinutesWatched": 13,
+   "subscribersGained": 1
+  },
+  {
+   "day": "2026-12-14",
+   "views": 97,
+   "estimatedMinutesWatched": 52,
+   "subscribersGained": 2
+  },
+  {
+   "day": "2026-12-15",
+   "views": 7,
+   "estimatedMinutesWatched": 2,
+   "subscribersGained": 1
+  },
+  {
+   "day": "2026-12-16",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-17",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-18",
+   "views": 5,
+   "estimatedMinutesWatched": 2,
+   "subscribersGained": 0
+  }
+ ],
+ "fuentes_trafico": [
+  {
+   "insightTrafficSourceType": "RELATED_VIDEO",
+   "views": 116,
+   "estimatedMinutesWatched": 46
+  },
+  {
+   "insightTrafficSourceType": "YT_CHANNEL",
+   "views": 30,
+   "estimatedMinutesWatched": 17
+  },
+  {
+   "insightTrafficSourceType": "YT_SEARCH",
+   "views": 6,
+   "estimatedMinutesWatched": 3
+  },
+  {
+   "insightTrafficSourceType": "YT_OTHER_PAGE",
+   "views": 4,
+   "estimatedMinutesWatched": 4
+  },
+  {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "SUBSCRIBER",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  },
+  {
+   "insightTrafficSourceType": "EXT_URL",
+   "views": 1,
+   "estimatedMinutesWatched": 0
+  }
+ ],
+ "por_video": [
+  {
+   "video": "qlaDbZl2L90",
+   "views": 82,
+   "estimatedMinutesWatched": 44,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 22.86,
+   "likes": 2,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep10"
+  },
+  {
+   "video": "_pFKesDXpXs",
+   "views": 21,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 8,
+   "averageViewPercentage": 6.819999999999999,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep09"
+  },
+  {
+   "video": "EQME6MEi7XA",
+   "views": 13,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 15,
+   "averageViewPercentage": 10.64,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 1,
+   "subscribersLost": 0,
+   "episodio": "ep12"
+  },
+  {
+   "video": "OsJTfHM-Phw",
+   "views": 7,
+   "estimatedMinutesWatched": 5,
+   "averageViewDuration": 50,
+   "averageViewPercentage": 34.69,
+   "likes": 3,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep11"
+  },
+  {
+   "video": "ihi5_h1oXnA",
+   "views": 7,
+   "estimatedMinutesWatched": 2,
+   "averageViewDuration": 22,
+   "averageViewPercentage": 16.35,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep08"
+  },
+  {
+   "video": "ti3P-7fMaUk",
+   "views": 7,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 24.26,
+   "likes": 1,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep05"
+  },
+  {
+   "video": "U7x0NKkOTy0",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 8.18,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep04"
+  },
+  {
+   "video": "qZXSrHS1CYU",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 10,
+   "averageViewPercentage": 7.180000000000001,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep19"
+  },
+  {
+   "video": "tE3ntrLvAt0",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 12,
+   "averageViewPercentage": 9.52,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep02"
+  },
+  {
+   "video": "PVAq8U3vFcI",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 15.6,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep07"
+  },
+  {
+   "video": "Pj2Zl-HyEnA",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 35,
+   "averageViewPercentage": 119.33,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep11-short"
+  },
+  {
+   "video": "Ql50LKVUwQI",
+   "views": 2,
+   "estimatedMinutesWatched": 1,
+   "averageViewDuration": 33,
+   "averageViewPercentage": 22.62,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep21"
+  },
+  {
+   "video": "xo7NcbHBeDY",
+   "views": 2,
+   "estimatedMinutesWatched": 3,
+   "averageViewDuration": 95,
+   "averageViewPercentage": 61.980000000000004,
+   "likes": 1,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep01"
+  },
+  {
+   "video": "NiQAix4AOdc",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 40,
+   "averageViewPercentage": 26.85,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep03"
+  },
+  {
+   "video": "bwSRdQKHKk0",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 19,
+   "averageViewPercentage": 63.67,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep17-short"
+  },
+  {
+   "video": "wKtOfDCAvs8",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 53,
+   "averageViewPercentage": 30.11,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "?"
+  }
+ ],
+ "ok": true
 }
