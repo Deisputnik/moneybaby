@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Arriba y abajo, a cepillarse los dientes | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-20T22:34:43Z"
+  "publicado_utc": "2026-12-20T22:34:43Z",
+  "hecho_publico_utc": "2026-12-20T23:50:36Z"
 }

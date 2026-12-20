@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Los colores de la pandilla | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-20T22:36:05Z"
+  "publicado_utc": "2026-12-20T22:36:05Z",
+  "hecho_publico_utc": "2026-12-20T23:50:34Z"
 }
