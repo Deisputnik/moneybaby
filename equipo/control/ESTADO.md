@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟢
-Actualizado 2026-12-20T22:34:13Z
+Actualizado 2026-12-20T22:35:51Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Actualizado 2026-12-20T22:34:13Z
 | ep19 | cancion | publicado |  |
 | ep20 | cancion | cola | calidad ≥ 90: programado en cola/ |
 | ep21 | cancion | publicado |  |
-| ep22 | cancion | cola | calidad ≥ 90: programado en cola/ |
+| ep22 | cancion | publicado |  |
 | ep23 | cancion | publicado |  |
 | ep24 | cancion | publicado |  |
 | ep25 | cancion | publicado |  |
