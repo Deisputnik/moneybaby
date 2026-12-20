@@ -15,7 +15,5 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  },
-  "reintentos": 3,
-  "ultimo_error": "YouTube HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+  }
 }
