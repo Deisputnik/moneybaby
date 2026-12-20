@@ -18,6 +18,6 @@
     ],
     "privacidad": "public"
   },
-  "reintentos": 1,
+  "reintentos": 2,
   "ultimo_error": "YouTube HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
 }
