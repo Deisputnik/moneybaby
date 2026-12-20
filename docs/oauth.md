@@ -9,3 +9,10 @@ El publicador necesita tres secretos en GitHub (Settings → Secrets and variabl
 4. Comprobarlo sin subir nada: `python3 herramientas/youtube.py comprobar` debe devolver el canal Moneybaby.
 
 Las contraseñas y los códigos los introduce siempre el dueño; nadie más los escribe.
+
+## Estado a 21/12/2026 (leer antes de tocar credenciales)
+- La app de Google Cloud de Moneybaby está **«En producción»**: el token de refresco ya no caduca a los 7 días. Si vuelve a dar `invalid_grant`, avisar al dueño con una línea; no reintentar sin parar (cada pieza se bloquea a los 3 reintentos: tras renovar el secreto hay que poner `reintentos` a 0 en `cola/*.json`).
+- Alcances del token: `youtube`, `youtube.force-ssl`, `yt-analytics.readonly` y `yt-analytics-monetary.readonly`.
+- **Analíticas:** `herramientas/analytics.py` (workflow `analytics.yml`, a mano) lee 120 días de la YouTube Analytics API y escribe `analiticas/ultimo.json` (totales, tráfico, métricas por vídeo y retención). Úsalo para decidir mejoras de `docs/calidad.md`; son pocos datos, no sacar conclusiones fuertes.
+- El token solo se pega en el secreto `YOUTUBE_REFRESH_TOKEN`; nunca en archivos, commits ni registros (repo público).
+
