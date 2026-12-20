@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "Yi8STtPkXL0",
+    "enlace": "https://youtube.com/watch?v=Yi8STtPkXL0",
+    "titulo": "Arriba y abajo, a cepillarse los dientes | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-20T22:34:43Z"
 }

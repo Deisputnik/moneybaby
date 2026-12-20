@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "pftsnhJpIZ0",
+    "enlace": "https://youtube.com/watch?v=pftsnhJpIZ0",
+    "titulo": "Pompi y la Pandilla Burbuja | Arriba y abajo, a cepillarse los dientes | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-20T22:34:43Z"
 }
