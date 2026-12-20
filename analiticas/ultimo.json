@@ -1,0 +1,6 @@
+{
+ "generado": "2026-12-20",
+ "desde": "2026-08-22",
+ "ok": false,
+ "error": "YouTube HTTP 400: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}"
+}
