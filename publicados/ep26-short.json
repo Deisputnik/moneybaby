@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "2m-zWOANYkY",
+    "enlace": "https://youtube.com/watch?v=2m-zWOANYkY",
+    "titulo": "Diez burbujas, uno a uno | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-20T22:36:05Z"
 }

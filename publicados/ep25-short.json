@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "zJc-5HLm5l4",
+    "enlace": "https://youtube.com/watch?v=zJc-5HLm5l4",
+    "titulo": "Los colores de la pandilla | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-20T22:36:05Z"
 }
