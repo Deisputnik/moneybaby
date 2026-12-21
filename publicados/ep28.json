@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "YgV8q8XR6Kk",
+    "enlace": "https://youtube.com/watch?v=YgV8q8XR6Kk",
+    "titulo": "Pompi y la Pandilla Burbuja | Buenos días, burbujas | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-21T15:30:27Z"
 }
