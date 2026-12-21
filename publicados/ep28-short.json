@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Buenos días, burbujas | Pompi y la Pandilla Burbuja #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-21T17:30:09Z"
+  "publicado_utc": "2026-12-21T17:30:09Z",
+  "hecho_publico_utc": "2026-12-21T19:29:53Z"
 }
