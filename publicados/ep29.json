@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Contento, triste, enfadado: ¡todo pasa! | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-21T18:30:14Z"
+  "publicado_utc": "2026-12-21T18:30:14Z",
+  "hecho_publico_utc": "2026-12-21T20:29:41Z"
 }
