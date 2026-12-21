@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Buenos días, burbujas | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-21T15:30:27Z"
+  "publicado_utc": "2026-12-21T15:30:27Z",
+  "hecho_publico_utc": "2026-12-21T17:29:55Z"
 }
