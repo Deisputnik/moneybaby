@@ -198,10 +198,11 @@ def dibujar_personajes(c, t, boca, tr, spec, est, var, vert=False):
 SV, TXV, TYV = 1.3, 360 - 640 * 1.3, 1280 - 720 * 1.3   # escala y desplazamiento de la escena en 720x1280
 
 
-def ventana_short(items, dur):
-    """Tramo del Short: arranca en el primer estribillo y suma secciones hasta unos 28 s (máx. 58 s)."""
+def ventana_short(items, dur, segundo=False):
+    """Tramo del Short: arranca en el primer estribillo y suma secciones hasta unos 28 s (máx. 58 s).
+    segundo=True (22/12/2026): el otro tramo de la canción, desde el puente, para un segundo Short sin gastar créditos."""
     its = sorted(items, key=lambda i: i["voz"][0])
-    ini = next((k for k, i in enumerate(its) if i["nombre"].startswith("estribillo")), 0)
+    ini = next((k for k, i in enumerate(its) if i["nombre"].startswith("puente" if segundo else "estribillo")), 0)
     a = max(0.0, its[ini]["voz"][0] - 0.8)
     fin = its[ini]["voz"][1] + 0.8
     k = ini + 1
@@ -290,7 +291,7 @@ def main():
     env = np.sqrt(np.convolve(voz * voz, np.ones(int(.04 * SR)) / int(.04 * SR), mode="same"))
     t_ini = 0.0
     if vert:   # Short vertical: solo un tramo de la canción
-        t_ini, t_fin = ventana_short(items, dur)
+        t_ini, t_fin = ventana_short(items, dur, "--segundo" in sys.argv)
         total = t_fin - t_ini
         t_tit = 0.0
     else:

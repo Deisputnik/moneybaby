@@ -1,0 +1,73 @@
+name: Recopilatorio
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Recopilatorio (p. ej. rec01)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recopilatorio-${{ inputs.id }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libcairo2 ffmpeg >/dev/null
+          pip install -q numpy cairocffi
+          mkdir -p ~/.fonts && cp video/fuentes/*.ttf ~/.fonts/ && fc-cache -f
+      - name: Montar cada canción y unirlas
+        run: |
+          id="${{ inputs.id }}"
+          for e in $(python3 -c "import json;print(*json.load(open('episodios/$id/spec.json'))['incluye'])"); do
+            if [ ! -f "p_$e.mp4" ]; then
+              rm -rf voz_in; mkdir voz_in
+              gh release download voz --pattern "$e-musica.mp3" --pattern "$e-secciones.json" --dir voz_in
+              mv "voz_in/$e-secciones.json" voz_in/secciones.json
+              ffmpeg -y -loglevel error -i "voz_in/$e-musica.mp3" -ar 44100 -ac 1 voz_in/musica.wav
+              python3 -I video/montar.py "episodios/$e/spec.json" voz_in "p_$e.mp4"; rm -f "p_${e}_audio.wav"
+            fi
+            echo "file 'p_$e.mp4'" >> lista.txt
+          done
+          ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -c copy -movflags +faststart "$id.mp4"
+          ffprobe -v error -show_entries format=duration,size -of compact "$id.mp4"
+      - name: Subir a la release cola
+        run: |
+          gh release view cola >/dev/null 2>&1 || gh release create cola --prerelease --title "cola" --notes "Vídeos pendientes de subir. Los borra el publicador."
+          gh release upload cola "${{ inputs.id }}.mp4" --clobber
+      - name: Invalidar la nota de calidad del vídeo anterior
+        run: |
+          id="${{ inputs.id }}"
+          if [ -f "episodios/$id/calidad.json" ]; then
+            git config user.name "moneybaby-bot"; git config user.email "bot@users.noreply.github.com"
+            git rm -q "episodios/$id/calidad.json"
+            git commit -q -m "Render: $id rehecho, calidad pendiente [skip ci]" || true
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break || sleep 4; done
+          fi
+
+  despertar:
+    needs: render
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Despertar al controlador (encadena la siguiente fase)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run controlador.yml --repo "${{ github.repository }}" --ref main || true

@@ -64,19 +64,41 @@ def fase_de(ident, spec, voz, cola):
         return "publicado"
     if os.path.isfile(os.path.join(RAIZ, "cola", f"{ident}.json")):
         return "cola"
-    if spec.get("audio") == "cancion" and not audio_listo(ident, spec, voz):
+    if not spec.get("incluye") and spec.get("audio") == "cancion" and not audio_listo(ident, spec, voz):
         return "voz"
     cal = estado.leer(ident, "calidad.json")
     if f"{ident}.mp4" in cola:
         if not cal:
             return "calidad"
         return "cola_pendiente" if cal.get("ok") else "parado"
+    if spec.get("incluye"):   # recopilatorio: se monta con canciones ya hechas, cuando todas son públicas o están en cola
+        listas = all(f"{i}-musica.mp3" in voz and any(os.path.isfile(os.path.join(RAIZ, d, f"{i}.json")) for d in ("publicados", "cola"))
+                     for i in spec["incluye"])
+        return "render" if listas else "espera"
     if audio_listo(ident, spec, voz):
         return "render"
     return "voz"
 
 
 HORAS_HUECO = (14, 15, 17, 18, 20)   # UTC (15-16-18-19-21 h en Madrid, 8-9-11-12-14 h en México; público: madres de España, México y EE. UU., 19/12/2026), minuto :10 → 5 subidas por día de cuota (10.000 unidades / 1.600 por subida; el día de cuota empieza a las 08:00 UTC)
+
+
+HORA_RECOPILATORIO, HORA_SHORT2 = 15, 18   # UTC: con el catálogo hecho, uno de cada al día; así dura y no se vacía el canal (22/12/2026)
+
+
+def hueco_diario(hora):
+    """Primer día, desde hoy, con esa hora libre en cola/ y al menos 2 h por delante."""
+    DT = estado.datetime
+    ocupadas = set()
+    for ruta in glob.glob(os.path.join(RAIZ, "cola", "*.json")):
+        try:
+            ocupadas.add(json.load(open(ruta, encoding="utf-8"))["programado_utc"][:13])
+        except Exception:  # noqa: BLE001
+            pass
+    t = estado.ahora().replace(hour=hora, minute=10, second=0, microsecond=0)
+    while t < estado.ahora() + DT.timedelta(hours=2) or estado.iso(t)[:13] in ocupadas:
+        t += DT.timedelta(days=1)
+    return t
 
 
 def siguiente_hueco():
@@ -100,7 +122,7 @@ def siguiente_hueco():
 
 def programar(ident, spec):
     """Escribe cola/<id>.json con la hora de subida: el siguiente hueco libre del día (5 subidas por día de cuota)."""
-    hora = siguiente_hueco()
+    hora = hueco_diario(HORA_RECOPILATORIO) if spec.get("incluye") else siguiente_hueco()
     item = {"id": ident, "video": f"{ident}.mp4", "programado_utc": estado.iso(hora), "youtube": spec["youtube"]}
     with open(os.path.join(RAIZ, "cola", f"{ident}.json"), "w", encoding="utf-8") as f:
         json.dump(item, f, ensure_ascii=False, indent=2)
@@ -108,19 +130,23 @@ def programar(ident, spec):
     return item
 
 
-def programar_short(ident, spec):
-    """Escribe cola/<id>-short.json: un Short vertical del episodio, en el siguiente hueco libre."""
-    hora = siguiente_hueco()
+def programar_short(ident, spec, segundo=False):
+    """Escribe cola/<id>-short.json: un Short vertical del episodio, en el siguiente hueco libre. El segundo Short va a su hora diaria."""
+    hora = hueco_diario(HORA_SHORT2) if segundo else siguiente_hueco()
+    clave = f"{ident}-short2" if segundo else f"{ident}-short"
     yt = spec["youtube"]
     corto = spec.get("titulo_corto", "Canción")
-    estribillo = [l for l in spec["partes"].get("estribillo", [])][:4]
+    estribillo = [l for l in spec["partes"].get("puente" if segundo else "estribillo", [])][:4]
+    titulo = f"{estribillo[0].strip(' ,.')} | {corto} #Shorts" if segundo and estribillo else f"{corto} | Pompi y la Pandilla Burbuja #Shorts"
+    if len(titulo) > 100:
+        titulo = f"{corto} · otro trocito | Pompi #Shorts"
     desc = (f"{corto}: un trocito de la canción de Pompi, Plum y Doti.\n\n" + "\n".join(estribillo) +
             "\n\nCanción original de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.\n\n#Shorts #CancionesInfantiles")
-    item = {"id": f"{ident}-short", "video": f"{ident}-short.mp4", "programado_utc": estado.iso(hora),
-            "youtube": {"titulo": f"{corto} | Pompi y la Pandilla Burbuja #Shorts"[:100], "descripcion": desc,
+    item = {"id": clave, "video": f"{clave}.mp4", "programado_utc": estado.iso(hora),
+            "youtube": {"titulo": titulo[:100], "descripcion": desc,
                         "etiquetas": list(yt.get("etiquetas", []))[:10] + ["shorts", "canciones infantiles"],
                         "privacidad": yt.get("privacidad", "private")}}
-    with open(os.path.join(RAIZ, "cola", f"{ident}-short.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(RAIZ, "cola", f"{clave}.json"), "w", encoding="utf-8") as f:
         json.dump(item, f, ensure_ascii=False, indent=2)
         f.write("\n")
     return item
@@ -129,6 +155,27 @@ def programar_short(ident, spec):
 def gestionar_shorts(ids, fases, voz, cola):
     """Un Short por episodio con canción nueva, cuando su episodio largo ya está en cola o publicado.
     Si el vídeo vertical existe en la release, se programa; si no, se lanza shorts.yml (uno por pasada)."""
+    # Segundos Shorts: solo cuando ya no falta ningún primero, y con 3 días de margen en cola (se hacen poco a poco).
+    hechos = [i for i in ids if any(os.path.isfile(os.path.join(RAIZ, d, f"{i}-short.json")) for d in ("cola", "publicados"))]
+    if len(glob.glob(os.path.join(RAIZ, "cola", "*-short2.json"))) < 3 and all(
+            i in hechos or estado.leer(i, "spec.json").get("audio") != "cancion" or f"{i}-musica.mp3" not in voz for i in ids):
+        for ident in hechos:
+            if any(os.path.isfile(os.path.join(RAIZ, d, f"{ident}-short2.json")) for d in ("cola", "publicados")):
+                continue
+            est = estado.leer(ident)
+            if f"{ident}-short2.mp4" in cola:
+                programar_short(ident, estado.leer(ident, "spec.json"), segundo=True)
+                break
+            n, ult = est.get("short2_intentos", 0), est.get("short2_lanzado")
+            if n >= MAX_LANZAMIENTOS:
+                anotar_atasco(ident, "short2", f"shorts.yml relanzado {n} veces sin avanzar")
+                continue
+            if ult and (estado.ahora() - estado.datetime.datetime.fromisoformat(ult.replace("Z", "+00:00"))).total_seconds() < ESPERA_REINTENTO_MIN * 60:
+                break
+            lanzar("shorts.yml", ident, extra=[("segundo", "true")])
+            est["short2_intentos"], est["short2_lanzado"] = n + 1, estado.iso()
+            estado.escribir(ident, est)
+            break
     lanzado = False
     for ident in ids:
         spec = estado.leer(ident, "spec.json")
@@ -193,7 +240,7 @@ def main():
             nota = f"calidad < 90: {fallos}"
             anotar_atasco(ident, "calidad", fallos)
         elif fase in ("voz", "render", "calidad") and not reciente:
-            flujo = {"voz": "voces.yml", "render": "render.yml", "calidad": "calidad.yml"}[fase]
+            flujo = {"voz": "voces.yml", "render": "recopilatorio.yml" if spec.get("incluye") else "render.yml", "calidad": "calidad.yml"}[fase]
             if fase == "voz" and not hay_eleven:
                 nota = "esperando la voz (sin ELEVENLABS_API_KEY: se genera en sesión con el conector)"
             elif fase == "voz" and not puede_gastar_eleven(spec):

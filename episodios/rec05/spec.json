@@ -1,0 +1,29 @@
+{
+  "id": "rec05",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Nanas para dormir",
+  "incluye": [
+    "ep24",
+    "ep20",
+    "ep24",
+    "ep20"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "A DORMIR",
+  "youtube": {
+    "titulo": "Duerme, burbujita, con Pompi | Nanas para dormir | Canciones Infantiles",
+    "descripcion": "Nanas para dormir: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Duerme, burbujita (nana)\n2:58 La siesta de Plum\n5:56 Duerme, burbujita (nana)\n8:54 La siesta de Plum\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "nanas para dormir",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

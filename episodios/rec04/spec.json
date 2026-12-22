@@ -1,0 +1,31 @@
+{
+  "id": "rec04",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Canciones para bailar y jugar",
+  "incluye": [
+    "ep17",
+    "ep11",
+    "ep19",
+    "ep12",
+    "ep10",
+    "ep16"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "¡A BAILAR!",
+  "youtube": {
+    "titulo": "¡A bailar con Pompi, Plum y Doti! | Canciones para bailar y jugar | Canciones Infantiles",
+    "descripcion": "Canciones para bailar y jugar: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Mueve, mueve el cuerpo\n2:25 Patitos de goma, ¡cuac, cuac, cuac!\n4:51 Vamos de paseo en la barca\n7:16 A comer fruta, ¡qué rica!\n9:42 A recoger los juguetes\n12:08 Cuidamos el agua\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "canciones para bailar",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

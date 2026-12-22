@@ -11,7 +11,7 @@ import sys
 import estado
 import youtube
 
-MIN_DURACION = {"cancion": 120, "episodio": 480, "compilado": 1800}
+MIN_DURACION = {"cancion": 120, "episodio": 480, "recopilatorio": 480, "compilado": 1800}
 
 
 def _ffprobe(video):

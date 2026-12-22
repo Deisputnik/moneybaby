@@ -1,0 +1,29 @@
+{
+  "id": "rec02",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Canciones para portarse bien",
+  "incluye": [
+    "ep13",
+    "ep23",
+    "ep18",
+    "ep29"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "¡AMIGOS!",
+  "youtube": {
+    "titulo": "Pompi aprende a compartir y a decir gracias | Canciones para portarse bien | Canciones Infantiles",
+    "descripcion": "Canciones para portarse bien: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Por favor y gracias, palabras mágicas\n2:25 Compartir es divertido\n4:51 Un amigo nuevo en la bañera\n7:16 Contento, triste, enfadado: ¡todo pasa!\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "valores para niños",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

@@ -6,12 +6,16 @@ on:
       id:
         description: "Episodio del que sacar el Short (p. ej. ep14)"
         required: true
+      segundo:
+        description: "true = segundo Short (desde el puente)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
 
 concurrency:
-  group: shorts-${{ inputs.id }}
+  group: shorts-${{ inputs.id }}-${{ inputs.segundo }}
   cancel-in-progress: false
 
 jobs:
@@ -20,6 +24,7 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
+      SALIDA: ${{ inputs.id }}-short${{ inputs.segundo == 'true' && '2' || '' }}.mp4
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,10 +42,10 @@ jobs:
           mv "voz_in/${{ inputs.id }}-secciones.json" voz_in/secciones.json
           ffmpeg -y -loglevel error -i "voz_in/${{ inputs.id }}-musica.mp3" -ar 44100 -ac 1 voz_in/musica.wav
       - name: Render vertical (720x1280)
-        run: python3 -I video/montar.py episodios/${{ inputs.id }}/spec.json voz_in "${{ inputs.id }}-short.mp4" --vertical
+        run: python3 -I video/montar.py episodios/${{ inputs.id }}/spec.json voz_in "$SALIDA" --vertical ${{ inputs.segundo == 'true' && '--segundo' || '' }}
       - name: Comprobar el Short (vertical, entre 15 y 59 s, con audio)
         run: |
-          f="${{ inputs.id }}-short.mp4"
+          f="$SALIDA"
           d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
           s=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=s=x:p=0 "$f")
           a=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_type -of csv=p=0 "$f")
@@ -49,7 +54,7 @@ jobs:
       - name: Subir a la release cola
         run: |
           gh release view cola >/dev/null 2>&1 || gh release create cola --prerelease --title "cola" --notes "Vídeos pendientes de subir. Los borra el publicador."
-          gh release upload cola "${{ inputs.id }}-short.mp4" --clobber
+          gh release upload cola "$SALIDA" --clobber
 
   despertar:
     needs: short
