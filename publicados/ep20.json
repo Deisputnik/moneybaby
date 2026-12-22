@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "_yW4l733x5o",
+    "enlace": "https://youtube.com/watch?v=_yW4l733x5o",
+    "titulo": "Pompi y la Pandilla Burbuja | La siesta de Plum | Nana y Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-22T17:30:25Z"
 }
