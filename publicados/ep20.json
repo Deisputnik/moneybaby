@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | La siesta de Plum | Nana y Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-22T17:30:25Z"
+  "publicado_utc": "2026-12-22T17:30:25Z",
+  "hecho_publico_utc": "2026-12-22T19:29:48Z"
 }
