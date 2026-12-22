@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "tkij5q65awo",
+    "enlace": "https://youtube.com/watch?v=tkij5q65awo",
+    "titulo": "Ordenar es ayudar, ordenar es jugar | A recoger los juguetes #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-22T18:30:27Z"
 }
