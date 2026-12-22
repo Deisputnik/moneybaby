@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Ordenar es ayudar, ordenar es jugar | A recoger los juguetes #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-22T18:30:27Z"
+  "publicado_utc": "2026-12-22T18:30:27Z",
+  "hecho_publico_utc": "2026-12-22T20:29:55Z"
 }
