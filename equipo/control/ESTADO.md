@@ -1,5 +1,5 @@
-# Estado de Moneybaby 🟢
-Actualizado 2026-12-22T13:30:06Z
+# Estado de Moneybaby 🟡
+Actualizado 2026-12-22T14:10:32Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -32,3 +32,9 @@ Actualizado 2026-12-22T13:30:06Z
 | ep27 | cancion | publicado |  |
 | ep28 | cancion | publicado |  |
 | ep29 | cancion | publicado |  |
+| rec01 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec02 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec03 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec04 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec05 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec06 | compilado | render | lanzado recopilatorio.yml (intento 1) |
