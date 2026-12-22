@@ -14,5 +14,16 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "aviso_miniatura": "YouTube HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"m",
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "Ua4boKiVM_w",
+    "enlace": "https://youtube.com/watch?v=Ua4boKiVM_w",
+    "titulo": "Pompi y la Pandilla Burbuja | Cuidamos el agua | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-22T15:30:26Z"
 }
