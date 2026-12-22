@@ -16,7 +16,7 @@
     "privacidad": "public"
   },
   "aviso_miniatura": "YouTube HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"m",
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Cuidamos el agua | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-22T15:30:26Z"
+  "publicado_utc": "2026-12-22T15:30:26Z",
+  "hecho_publico_utc": "2026-12-22T17:29:53Z"
 }
