@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "tUt4nP-WmTo",
+    "enlace": "https://youtube.com/watch?v=tUt4nP-WmTo",
+    "titulo": "Vamos de paseo en la barca | Pompi y la Pandilla Burbuja #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-22T14:11:02Z"
 }
