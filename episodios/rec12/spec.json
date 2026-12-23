@@ -1,0 +1,31 @@
+{
+  "id": "rec12",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Canciones tranquilas antes de dormir",
+  "incluye": [
+    "ep21",
+    "ep22",
+    "ep29",
+    "ep20",
+    "ep24"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "BUENAS NOCHES",
+  "youtube": {
+    "titulo": "Pompi se baña, se calma y se duerme | Rutina de noche | Canciones Infantiles",
+    "descripcion": "Canciones tranquilas antes de dormir: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Burbuja, burbuja, a la bañera\n2:25 Arriba y abajo, a cepillarse los dientes\n4:51 Contento, triste, enfadado: ¡todo pasa!\n7:16 La siesta de Plum\n9:42 Duerme, burbujita (nana)\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "rutina de noche",
+      "canciones para dormir",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

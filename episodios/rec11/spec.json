@@ -1,0 +1,31 @@
+{
+  "id": "rec11",
+  "tipo": "recopilatorio",
+  "titulo_corto": "De paseo con la Pandilla Burbuja",
+  "incluye": [
+    "ep19",
+    "ep15",
+    "ep17",
+    "ep11",
+    "ep18"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "¡DE PASEO!",
+  "youtube": {
+    "titulo": "¡Nos vamos de paseo en barca! | De paseo con Pompi | Canciones Infantiles",
+    "descripcion": "De paseo con la Pandilla Burbuja: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Vamos de paseo en la barca\n2:25 Hoy llueve, hoy hace sol\n4:51 Mueve, mueve el cuerpo\n7:16 Patitos de goma, ¡cuac, cuac, cuac!\n9:42 Un amigo nuevo en la bañera\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "canciones para el coche",
+      "canciones para viajar",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "rec07",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Al agua con Pompi",
+  "incluye": [
+    "ep21",
+    "ep11",
+    "ep27",
+    "ep16",
+    "ep19"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "¡AL AGUA!",
+  "youtube": {
+    "titulo": "¡Pompi salta a la bañera con los patitos! | Canciones del agua | Canciones Infantiles",
+    "descripcion": "Al agua con Pompi: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Burbuja, burbuja, a la bañera\n2:25 Patitos de goma, ¡cuac, cuac, cuac!\n4:51 Manitas limpias, ¡frota y enjuaga!\n7:16 Cuidamos el agua\n9:42 Vamos de paseo en la barca\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "canciones del agua",
+      "canciones del baño",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

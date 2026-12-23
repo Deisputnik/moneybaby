@@ -1,0 +1,30 @@
+{
+  "id": "rec10",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Canciones para comer bien",
+  "incluye": [
+    "ep27",
+    "ep12",
+    "ep13",
+    "ep22"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "¡A COMER!",
+  "youtube": {
+    "titulo": "¡Pompi prueba la fruta y se lava los dientes! | Canciones para comer | Canciones Infantiles",
+    "descripcion": "Canciones para comer bien: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Manitas limpias, ¡frota y enjuaga!\n2:25 A comer fruta, ¡qué rica!\n4:51 Por favor y gracias, palabras mágicas\n7:16 Arriba y abajo, a cepillarse los dientes\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "comer sano para niños",
+      "canciones para comer",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}

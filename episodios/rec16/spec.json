@@ -1,0 +1,30 @@
+{
+  "id": "rec16",
+  "tipo": "recopilatorio",
+  "titulo_corto": "Llueve, sale el sol y cuidamos el agua",
+  "incluye": [
+    "ep15",
+    "ep16",
+    "ep19",
+    "ep12"
+  ],
+  "audio": "cancion",
+  "partes": {},
+  "orden": [],
+  "letra_revisada": true,
+  "miniatura_texto": "¡SOL Y LLUVIA!",
+  "youtube": {
+    "titulo": "¿Llueve o hace sol? Pompi mira por la ventana | La naturaleza | Canciones Infantiles",
+    "descripcion": "Llueve, sale el sol y cuidamos el agua: las canciones de Pompi, Plum y Doti seguidas, para cantar y jugar sin parar.\n\nCANCIONES\n\n0:00 Hoy llueve, hoy hace sol\n2:25 Cuidamos el agua\n4:51 Vamos de paseo en la barca\n7:16 A comer fruta, ¡qué rica!\n\nCanciones originales de Moneybaby. Imágenes, voz y música creadas con inteligencia artificial.",
+    "etiquetas": [
+      "canciones infantiles",
+      "canciones del tiempo",
+      "naturaleza para niños",
+      "canciones para niños",
+      "música infantil en español",
+      "recopilación de canciones infantiles",
+      "Moneybaby"
+    ],
+    "privacidad": "public"
+  }
+}
