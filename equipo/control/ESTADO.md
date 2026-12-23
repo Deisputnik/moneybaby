@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-23T12:37:15Z
+Actualizado 2026-12-23T12:37:51Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -40,13 +40,13 @@ Actualizado 2026-12-23T12:37:15Z
 | rec06 | compilado | cola | calidad ≥ 90: programado en cola/ |
 | rec07 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec08 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
-| rec09 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec09 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec10 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
 | rec11 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec12 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec13 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
-| rec14 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
-| rec15 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec14 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
+| rec15 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec16 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
 | rec17 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
 | rec18 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
