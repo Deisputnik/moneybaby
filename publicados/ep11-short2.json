@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Cuac, cuac, cuac, qué bien se pasa | Patitos de goma, ¡cuac, cuac, cuac! #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-23T18:30:30Z"
+  "publicado_utc": "2026-12-23T18:30:30Z",
+  "hecho_publico_utc": "2026-12-23T20:29:54Z"
 }
