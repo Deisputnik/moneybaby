@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟡
-Actualizado 2026-12-23T12:35:56Z
+Actualizado 2026-12-23T12:36:34Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -38,15 +38,15 @@ Actualizado 2026-12-23T12:35:56Z
 | rec04 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
 | rec05 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
 | rec06 | compilado | cola | calidad ≥ 90: programado en cola/ |
-| rec07 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
-| rec08 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec07 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
+| rec08 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec09 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
 | rec10 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
-| rec11 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
+| rec11 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec12 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
 | rec13 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
 | rec14 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
 | rec15 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
-| rec16 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
-| rec17 | recopilatorio | calidad | lanzado calidad.yml (intento 1) |
+| rec16 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
+| rec17 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
 | rec18 | recopilatorio | render | lanzado recopilatorio.yml (intento 1) |
