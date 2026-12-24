@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Probar cosas nuevas es una aventura | A comer fruta, ¡qué rica! #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-24T18:30:22Z"
+  "publicado_utc": "2026-12-24T18:30:22Z",
+  "hecho_publico_utc": "2026-12-24T20:29:45Z"
 }
