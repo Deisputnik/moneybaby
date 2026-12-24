@@ -14,5 +14,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "zzFjC2Aoal0",
+    "enlace": "https://youtube.com/watch?v=zzFjC2Aoal0",
+    "titulo": "Duerme, burbujita, con Pompi | Nanas para dormir | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-24T16:30:22Z"
 }
