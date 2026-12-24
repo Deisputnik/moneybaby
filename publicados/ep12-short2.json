@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "pbgxvqXNHGE",
+    "enlace": "https://youtube.com/watch?v=pbgxvqXNHGE",
+    "titulo": "Probar cosas nuevas es una aventura | A comer fruta, ¡qué rica! #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-24T18:30:22Z"
 }
