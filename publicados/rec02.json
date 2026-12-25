@@ -14,5 +14,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "5LAAYsjKcZE",
+    "enlace": "https://youtube.com/watch?v=5LAAYsjKcZE",
+    "titulo": "Pompi aprende a compartir y a decir gracias | Canciones para portarse bien | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-25T15:59:10Z"
 }
