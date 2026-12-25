@@ -19,7 +19,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import escena as E
 
-W, H, FPS, T, FUNDIDO = 1920, 1080, 24, 12.0, 1.0
+W, H, FPS, T, FUNDIDO = 2560, 1440, 24, 12.0, 1.0
 K = W / E.W
 E.AGUA_Y = 345                       # el agua, a media altura
 BASE_Y = E.AGUA_Y + 24
@@ -29,7 +29,8 @@ QUIEN = [("plum", 610, 74, 1.1, "aplauso"), ("pompi", 785, 106, 0.0, "saludo"), 
 def cielo():
     """Fondo fijo: cielo, arcoíris detrás de los personajes y nubes. La izquierda queda despejada para el nombre del canal."""
     E.configurar("dia")
-    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    s.set_device_scale(K, K)                             # pintado al tamaño de salida, sin ampliar
     c = cairo.Context(s)
     g = cairo.LinearGradient(0, 0, 0, E.AGUA_Y)
     g.add_color_stop_rgb(0, 0.24, 0.66, 1.0)
@@ -87,7 +88,8 @@ def main():
         return np.frombuffer(s.get_data(), np.uint8).reshape(H, W, 4).copy()
 
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-pix_fmt", "yuv420p", salida], stdin=subprocess.PIPE)
+                            "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-pix_fmt", "yuv420p",
+                            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", salida], stdin=subprocess.PIPE)
     import cv2
     for j in range(n):
         f = pinta(j)
