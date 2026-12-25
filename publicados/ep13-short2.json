@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Las palabras bonitas son como burbujas | Por favor y gracias, palabras mágicas #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-25T18:30:19Z"
+  "publicado_utc": "2026-12-25T18:30:19Z",
+  "hecho_publico_utc": "2026-12-25T20:29:56Z"
 }
