@@ -23,3 +23,5 @@ Nunca hay peligro real; si algo sale mal se resuelve con calma, ayuda y una canc
 
 ## Código
 `video/escena.py` (`personaje`, `isla`, `patito` = Cuaki, `objeto`, `clima`, `fondo(var)`), `video/montar.py` (foco, gestos, objetos) y `video/perfil.py` (miniaturas, avatar, banner).
+
+**Banner de vídeo (25/12/2026):** `video/banner_video.py <salida.mp4>` monta un bucle de 12 s con los cuatro cantando en la bañera, sin letras (YouTube pone encima el nombre del canal: en ordenador solo se ve la franja de arriba; en móvil, el centro). Se sube al canal como vídeo oculto y se elige en Studio → Personalización → Banner → Vídeo cuando YouTube ofrezca esa opción en el canal.
