@@ -15,7 +15,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -24,5 +24,6 @@
     "titulo": "Pompi aprende a compartir y a decir gracias | Canciones para portarse bien | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-25T15:59:10Z"
+  "publicado_utc": "2026-12-25T15:59:10Z",
+  "hecho_publico_utc": "2026-12-25T17:29:47Z"
 }
