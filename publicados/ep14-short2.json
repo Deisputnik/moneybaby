@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "OZnj_m4P1Pg",
+    "enlace": "https://youtube.com/watch?v=OZnj_m4P1Pg",
+    "titulo": "Redondo, cuadrado, triángulo y más | Círculo, cuadrado, triángulo #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-26T18:12:35Z"
 }
