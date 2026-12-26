@@ -14,5 +14,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "AdVtKsNisFE",
+    "enlace": "https://youtube.com/watch?v=AdVtKsNisFE",
+    "titulo": "¡A bailar con Pompi, Plum y Doti! | Canciones para bailar y jugar | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-26T15:30:19Z"
 }
