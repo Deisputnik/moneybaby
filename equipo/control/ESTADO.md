@@ -1,5 +1,5 @@
 # Estado de Moneybaby 🟢
-Actualizado 2026-12-26T15:30:06Z
+Actualizado 2026-12-26T16:04:49Z
 
 | Episodio | Tipo | Fase | Nota |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Actualizado 2026-12-26T15:30:06Z
 | rec01 | recopilatorio | publicado |  |
 | rec02 | recopilatorio | publicado |  |
 | rec03 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
-| rec04 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
+| rec04 | recopilatorio | publicado |  |
 | rec05 | recopilatorio | publicado |  |
 | rec06 | compilado | cola | calidad ≥ 90: programado en cola/ |
 | rec07 | recopilatorio | cola | calidad ≥ 90: programado en cola/ |
