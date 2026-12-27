@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Llueva o haga sol, siempre hay un juego | Hoy llueve, hoy hace sol #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-27T18:30:31Z"
+  "publicado_utc": "2026-12-27T18:30:31Z",
+  "hecho_publico_utc": "2026-12-27T20:29:43Z"
 }
