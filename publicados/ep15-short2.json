@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "vRNNwnyocWk",
+    "enlace": "https://youtube.com/watch?v=vRNNwnyocWk",
+    "titulo": "Llueva o haga sol, siempre hay un juego | Hoy llueve, hoy hace sol #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-27T18:30:31Z"
 }
