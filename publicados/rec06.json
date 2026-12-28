@@ -15,7 +15,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -24,5 +24,6 @@
     "titulo": "Pompi y la Pandilla Burbuja | Más de 45 minutos de canciones | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-28T15:30:56Z"
+  "publicado_utc": "2026-12-28T15:30:56Z",
+  "hecho_publico_utc": "2026-12-28T17:29:44Z"
 }
