@@ -14,5 +14,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "BA8C6jimyZ8",
+    "enlace": "https://youtube.com/watch?v=BA8C6jimyZ8",
+    "titulo": "Pompi y la Pandilla Burbuja | Más de 45 minutos de canciones | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-28T15:30:56Z"
 }
