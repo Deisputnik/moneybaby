@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Un salto, una vuelta, un aplauso final | Mueve, mueve el cuerpo #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-29T18:30:15Z"
+  "publicado_utc": "2026-12-29T18:30:15Z",
+  "hecho_publico_utc": "2026-12-29T20:29:45Z"
 }
