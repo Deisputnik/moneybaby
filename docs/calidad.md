@@ -1,5 +1,7 @@
 # Lista de calidad (antes de meter un episodio en `cola/`)
 
+**Antes de escribir un episodio o short nuevo, lee `equipo/formula.md`** (qué vídeos se ven más y cuáles se abandonan).
+
 Ningún episodio entra en la cola sin pasar todos los puntos. Se revisa el vídeo entero, no solo la miniatura.
 
 1. **Letra original:** ningún verso copia ni se parece de forma reconocible a una canción existente. Las tradicionales, verificadas una a una.

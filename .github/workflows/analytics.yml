@@ -1,7 +1,14 @@
 name: Analytics
 
+# 29/12/2026 (orden del dueño): una lectura al día y, con ella, equipo/formula.md. Los cron de este repo casi no se disparan, así que también
+# se lanza al terminar el Controlador; si ya se leyó hoy, no hace nada.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_run:
+    workflows: ["Controlador"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -23,14 +30,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: ¿Ya se leyó hoy?
+        id: hoy
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ] && grep -q "\"generado\": \"$(date -u +%F)\"" analiticas/ultimo.json 2>/dev/null; then
+            echo "hecho=si" >> "$GITHUB_OUTPUT"
+          fi
       - name: Leer Analytics
+        if: steps.hoy.outputs.hecho != 'si'
         run: python3 herramientas/analytics.py
+      - name: Fórmula
+        if: steps.hoy.outputs.hecho != 'si'
+        run: python3 herramientas/formula.py || echo "::warning::no se pudo escribir la fórmula"
       - name: Guardar resumen
-        if: always()
+        if: always() && steps.hoy.outputs.hecho != 'si'
         run: |
           git config user.name "moneybaby-bot"
           git config user.email "moneybaby-bot@users.noreply.github.com"
-          git add -A analiticas
+          git add -A analiticas $(ls equipo/formula.md 2>/dev/null)
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "Resumen de Analytics [skip ci]"
           for i in 1 2 3 4 5; do
