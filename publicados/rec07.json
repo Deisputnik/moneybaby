@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "qTYLu3aarVU",
+    "enlace": "https://youtube.com/watch?v=qTYLu3aarVU",
+    "titulo": "¡Pompi salta a la bañera con los patitos! | Canciones del agua | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-29T15:30:48Z"
 }
