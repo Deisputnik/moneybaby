@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "¡Pompi salta a la bañera con los patitos! | Canciones del agua | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-29T15:30:48Z"
+  "publicado_utc": "2026-12-29T15:30:48Z",
+  "hecho_publico_utc": "2026-12-29T17:30:05Z"
 }
