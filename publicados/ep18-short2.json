@@ -16,5 +16,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "YqvUHRqAyaU",
+    "enlace": "https://youtube.com/watch?v=YqvUHRqAyaU",
+    "titulo": "Ser amable es fácil y trae alegría | Un amigo nuevo en la bañera #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-30T18:30:17Z"
 }
