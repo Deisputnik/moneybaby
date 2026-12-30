@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "C3ASDewtvJE",
+    "enlace": "https://youtube.com/watch?v=C3ASDewtvJE",
+    "titulo": "¡Doti cuenta burbujas y recoge los juguetes! | Contamos y jugamos | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-30T15:30:10Z"
 }
