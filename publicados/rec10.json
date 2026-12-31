@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "jertDbnNRS0",
+    "enlace": "https://youtube.com/watch?v=jertDbnNRS0",
+    "titulo": "¡Pompi prueba la fruta y se lava los dientes! | Canciones para comer | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2026-12-31T15:30:01Z"
 }
