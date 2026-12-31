@@ -17,7 +17,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -26,5 +26,6 @@
     "titulo": "Volvemos despacio, ya es hora de cenar | Vamos de paseo en la barca #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-31T18:11:38Z"
+  "publicado_utc": "2026-12-31T18:11:38Z",
+  "hecho_publico_utc": "2026-12-31T19:29:55Z"
 }
