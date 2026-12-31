@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "¡Pompi prueba la fruta y se lava los dientes! | Canciones para comer | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2026-12-31T15:30:01Z"
+  "publicado_utc": "2026-12-31T15:30:01Z",
+  "hecho_publico_utc": "2026-12-31T17:29:50Z"
 }
