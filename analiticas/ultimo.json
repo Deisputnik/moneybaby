@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-30",
- "desde": "2026-09-01",
+ "generado": "2026-12-31",
+ "desde": "2026-09-02",
  "canal": {
   "canal_id": "UCdYG6oQWvX4A1yYvnUlRQjw",
   "titulo": "Moneybaby",
@@ -9,8 +9,8 @@
  },
  "total": [
   {
-   "views": 225,
-   "estimatedMinutesWatched": 95,
+   "views": 229,
+   "estimatedMinutesWatched": 96,
    "averageViewDuration": 28,
    "averageViewPercentage": 22.17,
    "likes": 9,
@@ -20,12 +20,6 @@
   }
  ],
  "por_dia": [
-  {
-   "day": "2026-09-01",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "subscribersGained": 0
-  },
   {
    "day": "2026-09-02",
    "views": 0,
@@ -727,6 +721,12 @@
    "views": 11,
    "estimatedMinutesWatched": 3,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-28",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "subscribersGained": 0
   }
  ],
  "fuentes_trafico": [
@@ -737,7 +737,7 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 50,
+   "views": 54,
    "estimatedMinutesWatched": 8
   },
   {
@@ -880,10 +880,10 @@
   },
   {
    "video": "OqQgEtPcMLk",
-   "views": 4,
+   "views": 5,
    "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 19.8,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 14.85,
    "likes": 0,
    "comments": 0,
    "subscribersGained": 0,
@@ -997,6 +997,18 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "episodio": "ep20-short"
+  },
+  {
+   "video": "9zHJgd-av7U",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 13,
+   "averageViewPercentage": 30.67,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep16-short2"
   },
   {
    "video": "Ib9ELr_wcjA",
@@ -1165,6 +1177,18 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "episodio": "ep22"
+  },
+  {
+   "video": "vRNNwnyocWk",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep15-short2"
   },
   {
    "video": "wKtOfDCAvs8",
