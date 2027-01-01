@@ -18,7 +18,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -27,5 +27,6 @@
     "titulo": "Shhh, shhh, que Plum se duerme | La siesta de Plum #Shorts",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2027-01-01T18:30:18Z"
+  "publicado_utc": "2027-01-01T18:30:18Z",
+  "hecho_publico_utc": "2027-01-01T20:29:39Z"
 }
