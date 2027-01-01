@@ -15,5 +15,15 @@
       "Moneybaby"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "o1KFfoLhcIw",
+    "enlace": "https://youtube.com/watch?v=o1KFfoLhcIw",
+    "titulo": "¡Doti busca colores y formas! | Colores y formas | Canciones Infantiles",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2027-01-01T15:29:55Z"
 }
