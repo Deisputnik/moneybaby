@@ -16,7 +16,7 @@
     ],
     "privacidad": "public"
   },
-  "estado": "subido_no_listado",
+  "estado": "publicado",
   "objetivo": "public",
   "resultado": {
     "estado": "publicado",
@@ -25,5 +25,6 @@
     "titulo": "¡Doti busca colores y formas! | Colores y formas | Canciones Infantiles",
     "privacidad": "unlisted"
   },
-  "publicado_utc": "2027-01-01T15:29:55Z"
+  "publicado_utc": "2027-01-01T15:29:55Z",
+  "hecho_publico_utc": "2027-01-01T16:55:06Z"
 }
