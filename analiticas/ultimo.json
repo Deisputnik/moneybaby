@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31",
- "desde": "2026-09-02",
+ "generado": "2027-01-01",
+ "desde": "2026-09-03",
  "canal": {
   "canal_id": "UCdYG6oQWvX4A1yYvnUlRQjw",
   "titulo": "Moneybaby",
@@ -9,10 +9,10 @@
  },
  "total": [
   {
-   "views": 229,
-   "estimatedMinutesWatched": 96,
-   "averageViewDuration": 28,
-   "averageViewPercentage": 22.17,
+   "views": 249,
+   "estimatedMinutesWatched": 100,
+   "averageViewDuration": 27,
+   "averageViewPercentage": 22.62,
    "likes": 9,
    "comments": 0,
    "subscribersGained": 7,
@@ -20,12 +20,6 @@
   }
  ],
  "por_dia": [
-  {
-   "day": "2026-09-02",
-   "views": 0,
-   "estimatedMinutesWatched": 0,
-   "subscribersGained": 0
-  },
   {
    "day": "2026-09-03",
    "views": 0,
@@ -727,6 +721,12 @@
    "views": 4,
    "estimatedMinutesWatched": 0,
    "subscribersGained": 0
+  },
+  {
+   "day": "2026-12-29",
+   "views": 20,
+   "estimatedMinutesWatched": 4,
+   "subscribersGained": 0
   }
  ],
  "fuentes_trafico": [
@@ -737,8 +737,8 @@
   },
   {
    "insightTrafficSourceType": "YT_SEARCH",
-   "views": 54,
-   "estimatedMinutesWatched": 8
+   "views": 73,
+   "estimatedMinutesWatched": 12
   },
   {
    "insightTrafficSourceType": "YT_CHANNEL",
@@ -761,14 +761,14 @@
    "estimatedMinutesWatched": 1
   },
   {
+   "insightTrafficSourceType": "NO_LINK_OTHER",
+   "views": 2,
+   "estimatedMinutesWatched": 0
+  },
+  {
    "insightTrafficSourceType": "PLAYLIST",
    "views": 2,
    "estimatedMinutesWatched": 4
-  },
-  {
-   "insightTrafficSourceType": "NO_LINK_OTHER",
-   "views": 1,
-   "estimatedMinutesWatched": 0
   },
   {
    "insightTrafficSourceType": "NOTIFICATION",
@@ -795,6 +795,18 @@
    "episodio": "ep10"
   },
   {
+   "video": "pbgxvqXNHGE",
+   "views": 33,
+   "estimatedMinutesWatched": 4,
+   "averageViewDuration": 17,
+   "averageViewPercentage": 37.94,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep12-short2"
+  },
+  {
    "video": "_pFKesDXpXs",
    "views": 21,
    "estimatedMinutesWatched": 3,
@@ -805,18 +817,6 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "episodio": "ep09"
-  },
-  {
-   "video": "pbgxvqXNHGE",
-   "views": 20,
-   "estimatedMinutesWatched": 1,
-   "averageViewDuration": 6,
-   "averageViewPercentage": 13.87,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "episodio": "ep12-short2"
   },
   {
    "video": "EQME6MEi7XA",
@@ -891,6 +891,18 @@
    "episodio": "ep21-short"
   },
   {
+   "video": "9zHJgd-av7U",
+   "views": 4,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 9,
+   "averageViewPercentage": 21.94,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep16-short2"
+  },
+  {
    "video": "tkij5q65awo",
    "views": 4,
    "estimatedMinutesWatched": 0,
@@ -925,6 +937,18 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "episodio": "ep11-short2"
+  },
+  {
+   "video": "2m-zWOANYkY",
+   "views": 3,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 13.56,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep26-short"
   },
   {
    "video": "U7x0NKkOTy0",
@@ -975,18 +999,6 @@
    "episodio": "ep02"
   },
   {
-   "video": "2m-zWOANYkY",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 5,
-   "averageViewPercentage": 16.83,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "episodio": "ep26-short"
-  },
-  {
    "video": "9ZTtB14OlIU",
    "views": 2,
    "estimatedMinutesWatched": 0,
@@ -999,18 +1011,6 @@
    "episodio": "ep20-short"
   },
   {
-   "video": "9zHJgd-av7U",
-   "views": 2,
-   "estimatedMinutesWatched": 0,
-   "averageViewDuration": 13,
-   "averageViewPercentage": 30.67,
-   "likes": 0,
-   "comments": 0,
-   "subscribersGained": 0,
-   "subscribersLost": 0,
-   "episodio": "ep16-short2"
-  },
-  {
    "video": "Ib9ELr_wcjA",
    "views": 2,
    "estimatedMinutesWatched": 1,
@@ -1021,6 +1021,18 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "episodio": "ep27"
+  },
+  {
+   "video": "OZnj_m4P1Pg",
+   "views": 2,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep14-short2"
   },
   {
    "video": "PVAq8U3vFcI",
@@ -1143,6 +1155,18 @@
    "episodio": "ep15"
   },
   {
+   "video": "YgV8q8XR6Kk",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 0,
+   "averageViewPercentage": 0,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep28"
+  },
+  {
    "video": "gC_uaZacpc8",
    "views": 1,
    "estimatedMinutesWatched": 0,
@@ -1177,6 +1201,18 @@
    "subscribersGained": 0,
    "subscribersLost": 0,
    "episodio": "ep22"
+  },
+  {
+   "video": "tUt4nP-WmTo",
+   "views": 1,
+   "estimatedMinutesWatched": 0,
+   "averageViewDuration": 4,
+   "averageViewPercentage": 15,
+   "likes": 0,
+   "comments": 0,
+   "subscribersGained": 0,
+   "subscribersLost": 0,
+   "episodio": "ep19-short"
   },
   {
    "video": "vRNNwnyocWk",
