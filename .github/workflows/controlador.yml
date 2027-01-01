@@ -1,13 +1,9 @@
 name: Controlador
 
 # Determinista, sin modelo. Cada 30 min y cada vez que termina un paso del flujo. Detalles en herramientas/controlador.py.
+# EN PAUSA desde 01/01/2027 (orden del dueño): sin disparos automáticos. Ver PAUSADO.md.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/30 * * * *"
-  workflow_run:
-    workflows: ["Voces", "Render", "Calidad", "Publicar cola", "Guardia YouTube"]
-    types: [completed]
 
 permissions:
   actions: write

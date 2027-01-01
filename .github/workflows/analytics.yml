@@ -2,13 +2,9 @@ name: Analytics
 
 # 29/12/2026 (orden del dueño): una lectura al día y, con ella, equipo/formula.md. Los cron de este repo casi no se disparan, así que también
 # se lanza al terminar el Controlador; si ya se leyó hoy, no hace nada.
+# EN PAUSA desde 01/01/2027 (orden del dueño): sin disparos automáticos. Ver PAUSADO.md.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 6 * * *"
-  workflow_run:
-    workflows: ["Controlador"]
-    types: [completed]
 
 permissions:
   contents: write

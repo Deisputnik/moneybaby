@@ -1,8 +1,7 @@
 name: Publicar cola
 
+# EN PAUSA desde 01/01/2027 (orden del dueño): sin disparos automáticos. Ver PAUSADO.md.
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       seco:

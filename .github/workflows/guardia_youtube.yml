@@ -1,9 +1,8 @@
 name: Guardia YouTube
 
+# EN PAUSA desde 01/01/2027 (orden del dueño): sin disparos automáticos. Ver PAUSADO.md.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "43 */2 * * *"
 
 permissions:
   contents: write
