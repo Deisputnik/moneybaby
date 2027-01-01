@@ -17,5 +17,15 @@
       "canciones infantiles"
     ],
     "privacidad": "public"
-  }
+  },
+  "estado": "subido_no_listado",
+  "objetivo": "public",
+  "resultado": {
+    "estado": "publicado",
+    "video_id": "trUer-sKQ9M",
+    "enlace": "https://youtube.com/watch?v=trUer-sKQ9M",
+    "titulo": "Shhh, shhh, que Plum se duerme | La siesta de Plum #Shorts",
+    "privacidad": "unlisted"
+  },
+  "publicado_utc": "2027-01-01T18:30:18Z"
 }
